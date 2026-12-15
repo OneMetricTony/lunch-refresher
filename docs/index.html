@@ -29,7 +29,7 @@ dl{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:6px 10px;margin:0 
 dt{color:var(--mut);font-size:14px}dd{margin:0}
 .btns{display:flex;flex-wrap:wrap;gap:8px}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;background:var(--chili);color:#fff;text-decoration:none}
-.btn.o{background:none;color:var(--chili);border:2px solid var(--chili)}
+.btn.o{font:inherit;cursor:pointer;background:none;color:var(--chili);border:2px solid var(--chili)}
 h3{font:800 24px/1.1 Archivo,sans-serif;margin:24px 0 4px}
 .sub{color:var(--mut);margin:0 0 10px;font-size:14px}
 .ctl{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:10px 0 14px}
@@ -190,12 +190,11 @@ function drawMap(){
  s+=`<rect x="292" y="222" width="16" height="16" rx="3" fill="var(--ink)"/><text x="312" y="252" style="fill:var(--ink)">Medical Sciences</text>`;
  svg.innerHTML=s;
 }
-const today=()=>document.querySelector('h1').textContent.replace('Lunch near U of T, ','');
-function mail(d){const sub=`Lunch today at 11:30: ${d.name}`;
- const body=`Hi all,\n\nHow about lunch today (${today()}) at 11:30?\n\n${d.name} (${d.cuisine})\n${d.address}\nAbout ${d.walk_min} min walk from the Medical Sciences Building\nPrice: ${price(d)}\n${d.phone?'Phone: '+d.phone+'\n':''}${d.maps?'Map: '+d.maps+'\n':''}\nLet me know if you're in.\n`;
- const q=`subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
- return phone?`ms-outlook://compose?${q}`:`https://outlook.office.com/mail/deeplink/compose?${q}`;}
-const mbtn=(d,cls)=>`<a class="btn ${cls}" href="${esc(mail(d))}"${phone?'':' target="_blank" rel="noopener"'}>Email</a>`;
+const labMsg=d=>d.msg||`Hi everyone! We will be having our lab lunch at 11:30 at ${d.name}. Hope to see you there! ${(d.maps||'').split('&g_mp=')[0]}`;
+const mbtn=(d,cls)=>`<button type="button" class="btn ${cls} copy" data-i="${D.indexOf(d)}">Copy email message</button>`;
+function oldCopy(t){const a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);const ok=document.execCommand('copy');a.remove();return ok?Promise.resolve():Promise.reject();}
+function copyText(t){return navigator.clipboard&&isSecureContext?navigator.clipboard.writeText(t).catch(()=>oldCopy(t)):oldCopy(t);}
+document.addEventListener('click',e=>{const b=e.target.closest('.copy');if(!b)return;e.stopPropagation();const d=D[+b.dataset.i];copyText(labMsg(d)).then(()=>{const o=b.textContent;b.textContent='Copied!';setTimeout(()=>b.textContent=o,1600)},()=>{let t=b.parentElement.querySelector('textarea.msg');if(!t){t=document.createElement('textarea');t.className='msg';t.readOnly=true;t.rows=4;t.style.cssText='width:100%;margin-top:8px;font:inherit;font-size:14px;padding:8px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)';b.parentElement.appendChild(t)}t.value=labMsg(d);t.focus();t.select();b.textContent='Select and copy below'});},true);
 function links(d){return `${d.phone?`<a class="btn" href="tel:${esc(d.phone.replace(/[^\d+]/g,''))}">Call ${esc(d.phone)}</a>`:''}${d.website?`<a class="btn o" href="${esc(d.website)}" target="_blank" rel="noopener">Website</a>`:''}${d.maps?`<a class="btn o" href="${esc(d.maps)}" target="_blank" rel="noopener">Google Maps</a>`:''}${mbtn(d,'o')}`;}
 function show(i){const d=D[i];if(!d)return;cur=i;
  card.style.borderLeftColor=col(d);

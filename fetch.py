@@ -156,6 +156,19 @@ def cuisine_of(p):
     return t, short
 
 
+# Short, warm lab-group messages, one per place, rebuilt on every refresh (plain code, no AI).
+MSGS = [
+    "Hi everyone! We will be having our lab lunch at 11:30 at {name}. Hope to see you there! {maps}",
+    "Hi all, lab lunch today is at 11:30 at {name}, about a {walk}-minute walk. See you there! {maps}",
+    "Hello lab! Let's meet for lunch at 11:30 at {name}. Looking forward to catching up! {maps}",
+    "Hi team, our lab lunch is at 11:30 today at {name}. Come hungry! {maps}",
+    "Hi everyone, join us for lab lunch at 11:30 at {name}. It'll be great to see you all! {maps}",
+]
+
+def lab_message(r, date):
+    i = sum(map(ord, date.isoformat() + r["name"])) % len(MSGS)
+    return MSGS[i].format(name=r["name"], walk=r["walk_min"], maps=r["maps"].split("&g_mp=")[0]).strip()
+
 def main():
     key = os.environ.get("GOOGLE_PLACES_API_KEY", "").strip()
     if not key:
@@ -219,6 +232,8 @@ def main():
     if not places:
         sys.exit("No places passed the filters; keeping the old data.json")
     places.sort(key=lambda r: (not r["thai"], r["cuisine"] != "Thai", r["cuisine"].lower(), r["walk_min"]))
+    for r in places:
+        r["msg"] = lab_message(r, date)
 
     data = dict(
         generated_at=now.isoformat(timespec="seconds"),

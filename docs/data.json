@@ -62,7 +62,8 @@
    "reservable": true,
    "lat": 43.655830699999996,
    "lng": -79.39343029999999,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Koh Lipe Thai Kitchen. Come hungry! https://maps.google.com/?cid=1449236093406724528"
   },
   {
    "name": "LHAO Thai Chinese by Koh Lipe",
@@ -86,7 +87,8 @@
    "reservable": null,
    "lat": 43.655755,
    "lng": -79.39353059999999,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at LHAO Thai Chinese by Koh Lipe, about a 9-minute walk. See you there! https://maps.google.com/?cid=9938965643783032036"
   },
   {
    "name": "555 Boat Noodles - Thai Mart",
@@ -110,7 +112,8 @@
    "reservable": false,
    "lat": 43.663042499999996,
    "lng": -79.384199,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at 555 Boat Noodles - Thai Mart. Hope to see you there! https://maps.google.com/?cid=4065651278700781074"
   },
   {
    "name": "Hi Hoi Tod Thai Street Food",
@@ -134,7 +137,8 @@
    "reservable": true,
    "lat": 43.6631366,
    "lng": -79.3839917,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Hi Hoi Tod Thai Street Food, about a 13-minute walk. See you there! https://maps.google.com/?cid=3004779212993139778"
   },
   {
    "name": "Evergreen Thai Kitchen and Bar",
@@ -158,7 +162,8 @@
    "reservable": true,
    "lat": 43.6550417,
    "lng": -79.38634809999999,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Evergreen Thai Kitchen and Bar, about a 14-minute walk. See you there! https://maps.google.com/?cid=14059404165852299230"
   },
   {
    "name": "Bangkok Garden",
@@ -182,7 +187,8 @@
    "reservable": true,
    "lat": 43.6577703,
    "lng": -79.3827963,
-   "found_by": "lunch"
+   "found_by": "lunch",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Bangkok Garden. It'll be great to see you all! https://maps.google.com/?cid=15520431483707468901"
   },
   {
    "name": "Som Tum Jinda Kensington",
@@ -206,7 +212,8 @@
    "reservable": true,
    "lat": 43.6574536,
    "lng": -79.4043148,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Som Tum Jinda Kensington. It'll be great to see you all! https://maps.google.com/?cid=6126613450006914978"
   },
   {
    "name": "Teow Tem Toh",
@@ -230,7 +237,8 @@
    "reservable": null,
    "lat": 43.6546643,
    "lng": -79.4019505,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Teow Tem Toh. Hope to see you there! https://maps.google.com/?cid=7348105372757715590"
   },
   {
    "name": "Evviva Breakfast and Lunch",
@@ -254,7 +262,8 @@
    "reservable": true,
    "lat": 43.6645882,
    "lng": -79.3876216,
-   "found_by": "lunch"
+   "found_by": "lunch",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Evviva Breakfast and Lunch. Looking forward to catching up! https://maps.google.com/?cid=4749927137404294682"
   },
   {
    "name": "Light Cafe",
@@ -278,7 +287,8 @@
    "reservable": false,
    "lat": 43.656002799999996,
    "lng": -79.3930056,
-   "found_by": "lunch"
+   "found_by": "lunch",
+   "msg": "Hi all, lab lunch today is at 11:30 at Light Cafe, about a 8-minute walk. See you there! https://maps.google.com/?cid=11446094827603661488"
   },
   {
    "name": "Hong Shing Restaurant",
@@ -302,7 +312,8 @@
    "reservable": true,
    "lat": 43.654927,
    "lng": -79.3868933,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Hong Shing Restaurant. Come hungry! https://maps.google.com/?cid=16762663480510977977"
   },
   {
    "name": "Bread and Bowl",
@@ -326,7 +337,8 @@
    "reservable": null,
    "lat": 43.6562597,
    "lng": -79.3906909,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Bread and Bowl, about a 9-minute walk. See you there! https://maps.google.com/?cid=8348929010740889126"
   },
   {
    "name": "Nando's PERi-PERi",
@@ -350,7 +362,8 @@
    "reservable": false,
    "lat": 43.6619532,
    "lng": -79.3865411,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Nando's PERi-PERi. Looking forward to catching up! https://maps.google.com/?cid=7924077033400178240"
   },
   {
    "name": "LALA Spicy Lab Downtown 辣辣冒菜",
@@ -374,7 +387,8 @@
    "reservable": null,
    "lat": 43.6588413,
    "lng": -79.394261,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at LALA Spicy Lab Downtown 辣辣冒菜. Come hungry! https://maps.google.com/?cid=14028663894304615499"
   },
   {
    "name": "小城故事 Town Story BBQ",
@@ -398,7 +412,8 @@
    "reservable": null,
    "lat": 43.6573967,
    "lng": -79.40020439999999,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at 小城故事 Town Story BBQ. Come hungry! https://maps.google.com/?cid=4871651655834033970"
   },
   {
    "name": "Deer Garden Signatures Toronto",
@@ -422,7 +437,8 @@
    "reservable": null,
    "lat": 43.6602843,
    "lng": -79.3858254,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Deer Garden Signatures Toronto. It'll be great to see you all! https://maps.google.com/?cid=1427416445501805246"
   },
   {
    "name": "Mother's Dumplings",
@@ -446,7 +462,8 @@
    "reservable": true,
    "lat": 43.657116699999996,
    "lng": -79.3994361,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Mother's Dumplings. It'll be great to see you all! https://maps.google.com/?cid=1024079769725350386"
   },
   {
    "name": "New Sky Restaurant",
@@ -470,7 +487,8 @@
    "reservable": true,
    "lat": 43.6570356,
    "lng": -79.4002786,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at New Sky Restaurant, about a 11-minute walk. See you there! https://maps.google.com/?cid=13045769496826946627"
   },
   {
    "name": "A Szechuan Restaurant",
@@ -494,7 +512,8 @@
    "reservable": true,
    "lat": 43.657015799999996,
    "lng": -79.3999348,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at A Szechuan Restaurant. Hope to see you there! https://maps.google.com/?cid=1679246576839217652"
   },
   {
    "name": "来福砂锅王 Fortune King Hotpot",
@@ -518,7 +537,8 @@
    "reservable": true,
    "lat": 43.6555889,
    "lng": -79.3987964,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at 来福砂锅王 Fortune King Hotpot. Looking forward to catching up! https://maps.google.com/?cid=12290816282280819022"
   },
   {
    "name": "Grandma Kitchen",
@@ -542,7 +562,8 @@
    "reservable": true,
    "lat": 43.6562589,
    "lng": -79.3996568,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Grandma Kitchen. Come hungry! https://maps.google.com/?cid=6635351638556751282"
   },
   {
    "name": "Mr. Fish",
@@ -566,7 +587,8 @@
    "reservable": true,
    "lat": 43.6547305,
    "lng": -79.3984669,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Mr. Fish, about a 12-minute walk. See you there! https://maps.google.com/?cid=14514740440634162143"
   },
   {
    "name": "Cheng Du Street Food",
@@ -590,7 +612,8 @@
    "reservable": false,
    "lat": 43.653499599999996,
    "lng": -79.3948309,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Cheng Du Street Food. Looking forward to catching up! https://maps.google.com/?cid=6222877445282483243"
   },
   {
    "name": "Asian Legend",
@@ -614,7 +637,8 @@
    "reservable": true,
    "lat": 43.6536569,
    "lng": -79.3951222,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Asian Legend. Come hungry! https://maps.google.com/?cid=1159473246609644340"
   },
   {
    "name": "Swatow Restaurant",
@@ -638,7 +662,8 @@
    "reservable": false,
    "lat": 43.653836,
    "lng": -79.3981091,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Swatow Restaurant. Hope to see you there! https://maps.google.com/?cid=15617024215381151925"
   },
   {
    "name": "J & C RESTAURANT 聚味轩",
@@ -662,7 +687,8 @@
    "reservable": null,
    "lat": 43.6536464,
    "lng": -79.3986982,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at J & C RESTAURANT 聚味轩. Looking forward to catching up! https://maps.google.com/?cid=2749756504563109802"
   },
   {
    "name": "Yueh Tung Restaurant",
@@ -686,7 +712,8 @@
    "reservable": true,
    "lat": 43.655137499999995,
    "lng": -79.3852591,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Yueh Tung Restaurant. Looking forward to catching up! https://maps.google.com/?cid=9382328814389300920"
   },
   {
    "name": "Rol San Restaurant",
@@ -710,7 +737,8 @@
    "reservable": false,
    "lat": 43.6554704,
    "lng": -79.3994153,
-   "found_by": "dim sum"
+   "found_by": "dim sum",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Rol San Restaurant. Come hungry! https://maps.google.com/?cid=3187647374273283275"
   },
   {
    "name": "Dim Sum King Seafood Restaurant",
@@ -734,7 +762,8 @@
    "reservable": true,
    "lat": 43.6533175,
    "lng": -79.3954437,
-   "found_by": "dim sum"
+   "found_by": "dim sum",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Dim Sum King Seafood Restaurant. Hope to see you there! https://maps.google.com/?cid=6180144109607702005"
   },
   {
    "name": "New Treasure Restaurant",
@@ -758,7 +787,8 @@
    "reservable": true,
    "lat": 43.655526599999995,
    "lng": -79.3854848,
-   "found_by": "lunch"
+   "found_by": "lunch",
+   "msg": "Hi team, our lab lunch is at 11:30 today at New Treasure Restaurant. Come hungry! https://maps.google.com/?cid=9514330458946218473"
   },
   {
    "name": "Rosewood Asian Cuisine",
@@ -782,7 +812,8 @@
    "reservable": true,
    "lat": 43.6530667,
    "lng": -79.3966354,
-   "found_by": "dim sum"
+   "found_by": "dim sum",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Rosewood Asian Cuisine. It'll be great to see you all! https://maps.google.com/?cid=12045060827734113484"
   },
   {
    "name": "Fran's Restaurant",
@@ -806,7 +837,8 @@
    "reservable": true,
    "lat": 43.6614536,
    "lng": -79.3840553,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Fran's Restaurant. Hope to see you there! https://maps.google.com/?cid=7036570544090730430"
   },
   {
    "name": "Gallery Grill",
@@ -830,7 +862,8 @@
    "reservable": true,
    "lat": 43.663928999999996,
    "lng": -79.39404700000001,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Gallery Grill, about a 6-minute walk. See you there! https://maps.google.com/?cid=1134758006103833089"
   },
   {
    "name": "Petra Ave Market",
@@ -854,7 +887,8 @@
    "reservable": null,
    "lat": 43.655543099999996,
    "lng": -79.3853875,
-   "found_by": "Middle Eastern restaurant"
+   "found_by": "Middle Eastern restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Petra Ave Market, about a 14-minute walk. See you there! https://maps.google.com/?cid=872782573668247023"
   },
   {
    "name": "Magical Taste of China",
@@ -878,7 +912,8 @@
    "reservable": true,
    "lat": 43.653295,
    "lng": -79.3969086,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Magical Taste of China. It'll be great to see you all! https://maps.google.com/?cid=4268422680938928490"
   },
   {
    "name": "The Host Fine Indian Cuisine (Toronto)",
@@ -902,7 +937,8 @@
    "reservable": true,
    "lat": 43.656706299999996,
    "lng": -79.3861747,
-   "found_by": "Indian restaurant"
+   "found_by": "Indian restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at The Host Fine Indian Cuisine (Toronto). Hope to see you there! https://maps.google.com/?cid=9766228420421931134"
   },
   {
    "name": "Matagali Restaurant",
@@ -926,7 +962,8 @@
    "reservable": true,
    "lat": 43.657014,
    "lng": -79.3848721,
-   "found_by": "Indian restaurant"
+   "found_by": "Indian restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Matagali Restaurant. Hope to see you there! https://maps.google.com/?cid=14691800496213293619"
   },
   {
    "name": "Mercatto",
@@ -950,7 +987,8 @@
    "reservable": true,
    "lat": 43.6601369,
    "lng": -79.3876402,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Mercatto. It'll be great to see you all! https://maps.google.com/?cid=18134456665083877724"
   },
   {
    "name": "Piano Piano Restaurant",
@@ -974,7 +1012,8 @@
    "reservable": true,
    "lat": 43.6629906,
    "lng": -79.4028932,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Piano Piano Restaurant. Come hungry! https://maps.google.com/?cid=846489020398427433"
   },
   {
    "name": "T.O. Dickens Restaurant",
@@ -998,7 +1037,8 @@
    "reservable": true,
    "lat": 43.6567651,
    "lng": -79.40311919999999,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at T.O. Dickens Restaurant. Looking forward to catching up! https://maps.google.com/?cid=875073932885503098"
   },
   {
    "name": "Donatello Restaurant",
@@ -1022,7 +1062,8 @@
    "reservable": true,
    "lat": 43.6573753,
    "lng": -79.383461,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Donatello Restaurant. Hope to see you there! https://maps.google.com/?cid=3895320006894906536"
   },
   {
    "name": "Yuugi Izakaya",
@@ -1046,7 +1087,8 @@
    "reservable": true,
    "lat": 43.6557877,
    "lng": -79.3938575,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Yuugi Izakaya. Hope to see you there! https://maps.google.com/?cid=1437511008178154912"
   },
   {
    "name": "The Katsu and Salmon",
@@ -1070,7 +1112,8 @@
    "reservable": true,
    "lat": 43.654295,
    "lng": -79.390941,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at The Katsu and Salmon. Come hungry! https://maps.google.com/?cid=15243738321795979337"
   },
   {
    "name": "Tokyo Asakusa Shitamachi Tendon Akimitsu Canada",
@@ -1094,7 +1137,8 @@
    "reservable": null,
    "lat": 43.6573242,
    "lng": -79.3836163,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Tokyo Asakusa Shitamachi Tendon Akimitsu Canada. Looking forward to catching up! https://maps.google.com/?cid=13434885375460277688"
   },
   {
    "name": "Gyugyuya (Downtown Toronto)",
@@ -1118,7 +1162,8 @@
    "reservable": false,
    "lat": 43.6550055,
    "lng": -79.3864423,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Gyugyuya (Downtown Toronto). Looking forward to catching up! https://maps.google.com/?cid=16167905934640442613"
   },
   {
    "name": "Japango",
@@ -1142,7 +1187,8 @@
    "reservable": true,
    "lat": 43.655066,
    "lng": -79.385297,
-   "found_by": "lunch"
+   "found_by": "lunch",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Japango. Looking forward to catching up! https://maps.google.com/?cid=12388679467569966656"
   },
   {
    "name": "Hana Don Japanese Cuisine & Bar",
@@ -1166,7 +1212,8 @@
    "reservable": true,
    "lat": 43.655732,
    "lng": -79.38457629999999,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Hana Don Japanese Cuisine & Bar. Hope to see you there! https://maps.google.com/?cid=11506001389707277967"
   },
   {
    "name": "YOU DON YA",
@@ -1190,7 +1237,8 @@
    "reservable": false,
    "lat": 43.6557884,
    "lng": -79.38419379999999,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at YOU DON YA. It'll be great to see you all! https://maps.google.com/?cid=12272691122383102150"
   },
   {
    "name": "BOM Bibimbap",
@@ -1214,7 +1262,8 @@
    "reservable": true,
    "lat": 43.658502999999996,
    "lng": -79.38521,
-   "found_by": "Korean restaurant"
+   "found_by": "Korean restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at BOM Bibimbap. Looking forward to catching up! https://maps.google.com/?cid=7564604157419671473"
   },
   {
    "name": "KACHI",
@@ -1238,7 +1287,8 @@
    "reservable": true,
    "lat": 43.6537779,
    "lng": -79.3950222,
-   "found_by": "Korean restaurant"
+   "found_by": "Korean restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at KACHI. Hope to see you there! https://maps.google.com/?cid=11802793765813730918"
   },
   {
    "name": "Original Ka Chi",
@@ -1262,7 +1312,8 @@
    "reservable": true,
    "lat": 43.6544065,
    "lng": -79.3993357,
-   "found_by": "Korean restaurant"
+   "found_by": "Korean restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Original Ka Chi, about a 13-minute walk. See you there! https://maps.google.com/?cid=12358355666454687784"
   },
   {
    "name": "Seoul Gamjatang",
@@ -1286,7 +1337,8 @@
    "reservable": true,
    "lat": 43.662851599999996,
    "lng": -79.38344599999999,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Seoul Gamjatang, about a 14-minute walk. See you there! https://maps.google.com/?cid=17828977353159405783"
   },
   {
    "name": "Bapbo Korean Restaurant",
@@ -1310,7 +1362,8 @@
    "reservable": true,
    "lat": 43.6555944,
    "lng": -79.3849417,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Bapbo Korean Restaurant. It'll be great to see you all! https://maps.google.com/?cid=6715460442561543427"
   },
   {
    "name": "BIWON Korean Restaurant",
@@ -1334,7 +1387,8 @@
    "reservable": true,
    "lat": 43.6530506,
    "lng": -79.39684559999999,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at BIWON Korean Restaurant. Come hungry! https://maps.google.com/?cid=17263470776398197726"
   },
   {
    "name": "Chef Reza Downtown",
@@ -1358,7 +1412,8 @@
    "reservable": null,
    "lat": 43.6649903,
    "lng": -79.3847898,
-   "found_by": "Middle Eastern restaurant"
+   "found_by": "Middle Eastern restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Chef Reza Downtown. Looking forward to catching up! https://maps.google.com/?cid=2855082921458974753"
   },
   {
    "name": "Shamshiri Restaurant",
@@ -1382,7 +1437,8 @@
    "reservable": false,
    "lat": 43.666762999999996,
    "lng": -79.3854952,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Shamshiri Restaurant, about a 15-minute walk. See you there! https://maps.google.com/?cid=12439555611616767308"
   },
   {
    "name": "Four Four South Village",
@@ -1406,7 +1462,8 @@
    "reservable": true,
    "lat": 43.662341,
    "lng": -79.3837757,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Four Four South Village. Looking forward to catching up! https://maps.google.com/?cid=7191616608470308758"
   },
   {
    "name": "Adega Restaurante",
@@ -1430,7 +1487,8 @@
    "reservable": true,
    "lat": 43.6574337,
    "lng": -79.3832666,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Adega Restaurante. Looking forward to catching up! https://maps.google.com/?cid=10909748281956575952"
   },
   {
    "name": "Machida Shoten (College St)",
@@ -1454,7 +1512,8 @@
    "reservable": null,
    "lat": 43.6576902,
    "lng": -79.4027093,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Machida Shoten (College St). Looking forward to catching up! https://maps.google.com/?cid=17859833149309091428"
   },
   {
    "name": "Konjiki Ramen (Downtown)",
@@ -1478,7 +1537,8 @@
    "reservable": null,
    "lat": 43.6573168,
    "lng": -79.3836382,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Konjiki Ramen (Downtown). Hope to see you there! https://maps.google.com/?cid=6283243300537331935"
   },
   {
    "name": "Tosto",
@@ -1502,7 +1562,8 @@
    "reservable": true,
    "lat": 43.661198,
    "lng": -79.386414,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Tosto. Hope to see you there! https://maps.google.com/?cid=2316692883821286731"
   },
   {
    "name": "Korean Grill House Spadina",
@@ -1526,7 +1587,8 @@
    "reservable": true,
    "lat": 43.6573534,
    "lng": -79.399445,
-   "found_by": "lunch"
+   "found_by": "lunch",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Korean Grill House Spadina. Come hungry! https://maps.google.com/?cid=12245415044735433985"
   },
   {
    "name": "MIA Brunch Bar Downtown",
@@ -1550,7 +1612,8 @@
    "reservable": null,
    "lat": 43.6617719,
    "lng": -79.3843073,
-   "found_by": "lunch"
+   "found_by": "lunch",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at MIA Brunch Bar Downtown. Hope to see you there! https://maps.google.com/?cid=16971228898851497582"
   },
   {
    "name": "烹小鲜 Hao’s Bistro",
@@ -1574,7 +1637,8 @@
    "reservable": null,
    "lat": 43.6550885,
    "lng": -79.3984771,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at 烹小鲜 Hao’s Bistro, about a 12-minute walk. See you there! https://maps.google.com/?cid=3254852237263047515"
   },
   {
    "name": "CLAY Restaurant",
@@ -1598,7 +1662,8 @@
    "reservable": true,
    "lat": 43.6679866,
    "lng": -79.3933641,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at CLAY Restaurant. Looking forward to catching up! https://maps.google.com/?cid=4181369958187164010"
   },
   {
    "name": "Hemispheres Restaurant & Bistro",
@@ -1622,7 +1687,8 @@
    "reservable": true,
    "lat": 43.6548218,
    "lng": -79.3859659,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Hemispheres Restaurant & Bistro. Come hungry! https://maps.google.com/?cid=6500350753659519255"
   },
   {
    "name": "Wah Too Seafood Restaurant",
@@ -1646,7 +1712,8 @@
    "reservable": true,
    "lat": 43.6547309,
    "lng": -79.3872203,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Wah Too Seafood Restaurant. Come hungry! https://maps.google.com/?cid=2115054025771256314"
   },
   {
    "name": "Kyoto House",
@@ -1670,7 +1737,8 @@
    "reservable": true,
    "lat": 43.65525350000001,
    "lng": -79.38532430000001,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Kyoto House. Hope to see you there! https://maps.google.com/?cid=220087541071364339"
   },
   {
    "name": "Mabu Generation",
@@ -1694,7 +1762,8 @@
    "reservable": null,
    "lat": 43.6651186,
    "lng": -79.3849414,
-   "found_by": "Chinese restaurant"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Mabu Generation. Hope to see you there! https://maps.google.com/?cid=9457745910056619533"
   },
   {
    "name": "Brown Donkatsu - Dundas",
@@ -1718,7 +1787,8 @@
    "reservable": null,
    "lat": 43.655599599999995,
    "lng": -79.38487719999999,
-   "found_by": "Japanese restaurant"
+   "found_by": "Japanese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Brown Donkatsu - Dundas. Looking forward to catching up! https://maps.google.com/?cid=18324606729635226566"
   },
   {
    "name": "VegeDelight Vegetarian Restaurant Toronto 波羅蜜養生素食餐厅",
@@ -1742,7 +1812,8 @@
    "reservable": true,
    "lat": 43.655084599999995,
    "lng": -79.38631930000001,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at VegeDelight Vegetarian Restaurant Toronto 波羅蜜養生素食餐厅. It'll be great to see you all! https://maps.google.com/?cid=17667013191602147748"
   },
   {
    "name": "Dear Saigon",
@@ -1766,7 +1837,8 @@
    "reservable": true,
    "lat": 43.6588774,
    "lng": -79.3944145,
-   "found_by": "Vietnamese restaurant"
+   "found_by": "Vietnamese restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Dear Saigon. It'll be great to see you all! https://maps.google.com/?cid=11160679655786330329"
   },
   {
    "name": "Ba Ngoai Vietnamese Home Kitchen",
@@ -1790,7 +1862,8 @@
    "reservable": null,
    "lat": 43.655830099999996,
    "lng": -79.3938338,
-   "found_by": "Vietnamese restaurant"
+   "found_by": "Vietnamese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Ba Ngoai Vietnamese Home Kitchen. Looking forward to catching up! https://maps.google.com/?cid=12377621493670022554"
   },
   {
    "name": "Anh Dao Restaurant",
@@ -1814,7 +1887,8 @@
    "reservable": true,
    "lat": 43.6563042,
    "lng": -79.3991053,
-   "found_by": "restaurant"
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Anh Dao Restaurant. Looking forward to catching up! https://maps.google.com/?cid=960900477637017050"
   },
   {
    "name": "Saigon Lotus",
@@ -1838,7 +1912,8 @@
    "reservable": true,
    "lat": 43.65441020000001,
    "lng": -79.3992766,
-   "found_by": "Thai restaurant"
+   "found_by": "Thai restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Saigon Lotus. It'll be great to see you all! https://maps.google.com/?cid=17485669407857843754"
   },
   {
    "name": "TRE - Viet Heritage Kitchen & Bar",
@@ -1862,7 +1937,8 @@
    "reservable": true,
    "lat": 43.6574192,
    "lng": -79.3830942,
-   "found_by": "Vietnamese restaurant"
+   "found_by": "Vietnamese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at TRE - Viet Heritage Kitchen & Bar. Looking forward to catching up! https://maps.google.com/?cid=14445451035308955991"
   },
   {
    "name": "Pho Anh Vu Toronto",
@@ -1886,7 +1962,8 @@
    "reservable": null,
    "lat": 43.665563999999996,
    "lng": -79.3847002,
-   "found_by": "Vietnamese restaurant"
+   "found_by": "Vietnamese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Pho Anh Vu Toronto. Come hungry! https://maps.google.com/?cid=16066145852586441317"
   }
  ],
  "errors": []
