@@ -5,6 +5,10 @@ on:
     # 11:30 UTC, Tuesday to Sunday = 6:30 a.m. Toronto in winter (EST), 7:30 a.m. in summer (EDT)
     - cron: "30 11 * * 0,2-6"
   workflow_dispatch:
+  # Page edits go live straight away (deploy only, no new Places fetch). Data commits made by this workflow don't trigger it.
+  push:
+    branches: [main]
+    paths: ["docs/index.html"]
 
 permissions:
   contents: write
@@ -25,11 +29,13 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Fetch places
+        if: github.event_name != 'push'
         env:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
         run: python3 fetch.py
 
       - name: Commit data if it changed
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
