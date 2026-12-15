@@ -8,7 +8,7 @@ on:
   # Page edits go live straight away (deploy only, no new Places fetch). Data commits made by this workflow don't trigger it.
   push:
     branches: [main]
-    paths: ["docs/index.html", ".github/workflows/refresh.yml"]
+    paths: ["docs/index.html", "docs/opentable.json", ".github/workflows/refresh.yml"]
 
 permissions:
   contents: write

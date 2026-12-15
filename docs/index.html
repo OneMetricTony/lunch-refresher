@@ -260,7 +260,7 @@ function links(d){return `${d.phone?`<a class="btn" href="tel:${esc(d.phone.repl
 function show(i){const d=D[i];if(!d)return;cur=i;
  card.style.borderLeftColor=col(d);
  card.innerHTML=`<h2>${esc(d.name)}</h2><div class="tag">${esc(d.cuisine)} · ${esc(d.address)}</div>
-<dl><dt>Walk</dt><dd>About ${d.walk_min} min</dd><dt>Today</dt><dd>${esc(d.hours)}</dd><dt>Price</dt><dd${d.no_price?' class="flag"':''}>${esc(price(d))}</dd><dt>Rating</dt><dd>${esc(rate(d))} on Google</dd><dt>Group of 8</dt><dd>Call to confirm for 8${d.reservable?' (Google says it takes reservations)':''}</dd><dt>Phone</dt><dd>${esc(d.phone||'None listed')}</dd></dl>
+<dl><dt>Walk</dt><dd>About ${d.walk_min} min</dd><dt>Today</dt><dd>${esc(d.hours)}</dd><dt>Price</dt><dd${d.no_price?' class="flag"':''}>${esc(price(d))}</dd><dt>Rating</dt><dd>${esc(rate(d))} on Google</dd><dt>Group of 8</dt><dd>${otTxt(d)}</dd><dt>Phone</dt><dd>${esc(d.phone||'None listed')}</dd></dl>
 <div class="btns">${links(d)}</div>`;
  document.querySelectorAll('.pc').forEach(c=>c.classList.toggle('sel',+c.dataset.i===i));
  document.querySelectorAll('.pin').forEach(p=>{const c=p.querySelector('.dot');c.setAttribute('stroke',+p.dataset.i===i?'var(--ink)':'var(--bg)');c.setAttribute('stroke-width',+p.dataset.i===i?4:2)});
@@ -338,8 +338,11 @@ addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onS
 const topb=document.getElementById('top');addEventListener('scroll',()=>topb.classList.toggle('on',scrollY>900),{passive:true});topb.addEventListener('click',()=>scrollTo({top:0,behavior:smooth()}));
 svg.addEventListener('keydown',e=>{const p=e.target.closest('.pin');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+p.dataset.i)}});
 sortSel.addEventListener('change',render);filt.addEventListener('change',render);
-fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
+function otTxt(d){const o=OT&&OT.by_name&&OT.by_name[d.name];const fb='Call to confirm for 8'+(d.reservable?' (Google says it takes reservations)':'');if(!o)return fb;const t=(o.slots||[]).filter(x=>x.isAvailable&&x.time).map(x=>x.time);const u=new Date(OT.fetched_at).toLocaleTimeString('en-CA',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'});const a=o.opentable_url?` <a href="${esc(o.opentable_url)}" target="_blank" rel="noopener">OpenTable</a>`:'';return t.length?`OpenTable has ${esc(t.join(', '))} for ${esc(String(OT.party))} (checked ${esc(u)})${a}`:`No OpenTable tables for ${esc(String(OT.party))} (checked ${esc(u)})${a}`}
+let OT=null;
+fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(async j=>{
  D=j.places;
+ try{const o=await fetch('opentable.json',{cache:'no-store'});if(o.ok){const x=await o.json();if(x.date===j.date)OT=x}}catch(e){}
  const g=new Date(j.generated_at);
  const gs=g.toLocaleString('en-CA',{timeZone:'America/Toronto',weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'});
  document.querySelector('h1').textContent=`Lunch near U of T, ${j.weekday} ${new Date(j.date+'T12:00').toLocaleDateString('en-CA',{month:'long',day:'numeric'})}`;
