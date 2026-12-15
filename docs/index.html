@@ -19,7 +19,7 @@ header p{margin:0;opacity:.92;max-width:75ch}
 @media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
 #map{width:100%;height:auto;display:block;background:var(--card);border-radius:14px;touch-action:manipulation}
 #map text{font:600 11px Inter,sans-serif;fill:var(--mut)}
-.pin{cursor:pointer}.pin:focus{outline:none}.pin:focus circle{stroke:var(--ink);stroke-width:3}
+.pin{cursor:pointer}.pin:focus{outline:none}.pin:focus .dot{stroke:var(--ink);stroke-width:3}
 .key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);margin-top:8px}
 .key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
 #card{background:var(--card);border-radius:14px;padding:18px 20px;border-left:6px solid var(--chili);align-self:start}
@@ -44,6 +44,28 @@ select{font:inherit;min-height:44px;padding:0 12px;border-radius:10px;border:2px
 .pc .btns a{min-height:40px;font-size:14px}
 .flag{color:var(--saf);font-weight:600}
 footer{color:var(--mut);font-size:13px;padding:24px 0 40px}
+.hit{fill:transparent}
+#top{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));min-height:48px;padding:0 18px;border:0;border-radius:999px;background:var(--chili);color:#fff;font:600 15px Inter,sans-serif;box-shadow:0 4px 14px #0004;display:none}
+@media(max-width:600px){
+header{padding:14px 0 12px}
+h1{font-size:25px}
+header p{font-size:14px;line-height:1.45}
+main.w{display:flex;flex-direction:column}
+#sumbox{order:9;margin:8px 0 0}
+.top{padding:14px 0;gap:12px}
+#map text{font-size:14px}
+#card{padding:14px 16px}
+#card h2{font-size:22px}
+.btns .btn{flex:1 1 auto;justify-content:center}
+.ctl{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 -16px 12px;padding:10px 16px;border-bottom:1px solid var(--line)}
+.ctl label{flex:1 1 140px}.ctl select{width:100%}
+#count{padding-bottom:0}
+#list{grid-template-columns:minmax(0,1fr);gap:10px}
+.pc{padding:12px 14px}
+.pc dl{margin:6px 0 8px}
+.pc .r8{display:none}
+#top.on{display:block}
+}
 </style></head><body>
 <header><div class="w"><h1>Lunch near U of T today</h1>
 <p id="lede">Places open at 11:30 within a 15-minute walk of the Medical Sciences Building (1 King's College Circle), about $25&ndash;30 per person. Thai first. Refreshed every morning except Monday.</p></div></header>
@@ -144,7 +166,7 @@ Pho Anh Vu Toronto | Vietnamese | 15 min | 11 a.m. to 1 a.m. | $20–30 | (416) 
 <div id="list"></div>
 </main>
 <footer class="w" id="foot">Walking times are estimates from straight-line distance &times; 1.3 at 80 m a minute. The map is drawn, not to exact scale. Prices are Google's per-person ranges; places Google gives no price for are kept and marked. Hours can change, so confirm when booking.</footer>
-<script>
+<button id="top" type="button" aria-label="Back to the map">&uarr; Map</button><script>
 {
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LAT0=43.6606,LNG0=-79.3936,K=Math.cos(43.66*Math.PI/180);
@@ -152,7 +174,8 @@ const X=ln=>300+(ln-LNG0)*K*111.2*230, Y=la=>230-(la-LAT0)*111.2*230;
 const roads=[["College St",[43.6577,-79.4003],[43.6612,-79.3833]],["Dundas St W",[43.6527,-79.3990],[43.6560,-79.3830]],["Spadina Ave",[43.6522,-79.3983],[43.6600,-79.4011]],["University Ave",[43.6545,-79.3888],[43.6597,-79.3905]],["Bay St",[43.6553,-79.3837],[43.6700,-79.3893]],["Yonge St",[43.6560,-79.3808],[43.6705,-79.3862]],["Bloor St W",[43.6655,-79.4030],[43.6700,-79.3855]],["Carlton / College",[43.6612,-79.3833],[43.6620,-79.3790]]];
 const svg=document.getElementById('map'),card=document.getElementById('card'),list=document.getElementById('list');
 const sortSel=document.getElementById('sort'),filt=document.getElementById('filter');
-let D=[],cur=-1;
+let D=[],cur=-1;const phone=matchMedia('(max-width:600px)').matches;
+const smooth=()=>matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth';
 const col=d=>d.thai?'var(--chili)':'var(--mut)';
 const rate=d=>d.rating?`${d.rating.toFixed(1)} (${d.reviews.toLocaleString('en-CA')})`:'No rating';
 const price=d=>d.price?`${d.price} per person`:`No price on Google${d.price_level?' ('+d.price_level+')':''}`;
@@ -163,18 +186,24 @@ function drawMap(){
  s+=`<circle cx="300" cy="230" r="94" fill="none" stroke="var(--line)" stroke-dasharray="4 5"/><circle cx="300" cy="230" r="188" fill="none" stroke="var(--line)" stroke-dasharray="4 5"/>`;
  s+=`<text x="300" y="132" text-anchor="middle">~7 min</text><text x="300" y="38" text-anchor="middle">~15 min</text>`;
  const order=D.map((d,i)=>i).sort((a,b)=>D[a].thai-D[b].thai);
- for(const i of order){const d=D[i];s+=`<g class="pin" tabindex="0" data-i="${i}" role="button" aria-label="${esc(d.name)}"><circle cx="${X(d.lng)}" cy="${Y(d.lat)}" r="${d.thai?10:7}" fill="${col(d)}" stroke="var(--bg)" stroke-width="2"/></g>`;}
+ for(const i of order){const d=D[i];s+=`<g class="pin" tabindex="0" data-i="${i}" role="button" aria-label="${esc(d.name)}"><circle class="hit" cx="${X(d.lng)}" cy="${Y(d.lat)}" r="18"/><circle class="dot" cx="${X(d.lng)}" cy="${Y(d.lat)}" r="${d.thai?(phone?13:10):(phone?10:7)}" fill="${col(d)}" stroke="var(--bg)" stroke-width="2"/></g>`;}
  s+=`<rect x="292" y="222" width="16" height="16" rx="3" fill="var(--ink)"/><text x="312" y="252" style="fill:var(--ink)">Medical Sciences</text>`;
  svg.innerHTML=s;
 }
-function links(d){return `${d.phone?`<a class="btn" href="tel:${esc(d.phone.replace(/[^\d+]/g,''))}">Call ${esc(d.phone)}</a>`:''}${d.website?`<a class="btn o" href="${esc(d.website)}" target="_blank" rel="noopener">Website</a>`:''}${d.maps?`<a class="btn o" href="${esc(d.maps)}" target="_blank" rel="noopener">Google Maps</a>`:''}`;}
+const today=()=>document.querySelector('h1').textContent.replace('Lunch near U of T, ','');
+function mail(d){const sub=`Lunch today at 11:30: ${d.name}`;
+ const body=`Hi all,\n\nHow about lunch today (${today()}) at 11:30?\n\n${d.name} (${d.cuisine})\n${d.address}\nAbout ${d.walk_min} min walk from the Medical Sciences Building\nPrice: ${price(d)}\n${d.phone?'Phone: '+d.phone+'\n':''}${d.maps?'Map: '+d.maps+'\n':''}\nLet me know if you're in.\n`;
+ const q=`subject=${encodeURIComponent(sub)}&body=${encodeURIComponent(body)}`;
+ return phone?`ms-outlook://compose?${q}`:`https://outlook.office.com/mail/deeplink/compose?${q}`;}
+const mbtn=(d,cls)=>`<a class="btn ${cls}" href="${esc(mail(d))}"${phone?'':' target="_blank" rel="noopener"'}>Email</a>`;
+function links(d){return `${d.phone?`<a class="btn" href="tel:${esc(d.phone.replace(/[^\d+]/g,''))}">Call ${esc(d.phone)}</a>`:''}${d.website?`<a class="btn o" href="${esc(d.website)}" target="_blank" rel="noopener">Website</a>`:''}${d.maps?`<a class="btn o" href="${esc(d.maps)}" target="_blank" rel="noopener">Google Maps</a>`:''}${mbtn(d,'o')}`;}
 function show(i){const d=D[i];if(!d)return;cur=i;
  card.style.borderLeftColor=col(d);
  card.innerHTML=`<h2>${esc(d.name)}</h2><div class="tag">${esc(d.cuisine)} · ${esc(d.address)}</div>
 <dl><dt>Walk</dt><dd>About ${d.walk_min} min</dd><dt>Today</dt><dd>${esc(d.hours)}</dd><dt>Price</dt><dd${d.no_price?' class="flag"':''}>${esc(price(d))}</dd><dt>Rating</dt><dd>${esc(rate(d))} on Google</dd><dt>Group of 8</dt><dd>Call to confirm for 8${d.reservable?' (Google says it takes reservations)':''}</dd><dt>Phone</dt><dd>${esc(d.phone||'None listed')}</dd></dl>
 <div class="btns">${links(d)}</div>`;
  document.querySelectorAll('.pc').forEach(c=>c.classList.toggle('sel',+c.dataset.i===i));
- document.querySelectorAll('.pin').forEach(p=>{const c=p.querySelector('circle');c.setAttribute('stroke',+p.dataset.i===i?'var(--ink)':'var(--bg)');c.setAttribute('stroke-width',+p.dataset.i===i?4:2)});}
+ document.querySelectorAll('.pin').forEach(p=>{const c=p.querySelector('.dot');c.setAttribute('stroke',+p.dataset.i===i?'var(--ink)':'var(--bg)');c.setAttribute('stroke-width',+p.dataset.i===i?4:2)});}
 function lo(d){return d.price_lo??1e9}
 function render(){
  const by=sortSel.value,f=filt.value;
@@ -186,12 +215,13 @@ function render(){
  idx.sort((a,b)=>cmp(D[a],D[b]));
  document.getElementById('count').textContent=`${idx.length} place${idx.length===1?'':'s'}`;
  list.innerHTML=idx.map(i=>{const d=D[i];return `<article class="pc${d.thai?' thai':''}" data-i="${i}"><h4>${esc(d.name)}</h4><div class="tag" style="margin:0">${esc(d.cuisine)} · ${d.walk_min} min walk · ${esc(rate(d))}</div>
-<dl><dt>Hours</dt><dd>${esc(d.hours)}</dd><dt>Price</dt><dd${d.no_price?' class="flag"':''}>${esc(price(d))}</dd><dt>Phone</dt><dd>${d.phone?`<a href="tel:${esc(d.phone.replace(/[^\d+]/g,''))}">${esc(d.phone)}</a>`:'None listed'}</dd><dt>For 8</dt><dd>Call to confirm for 8</dd></dl>
-<div class="btns">${d.website?`<a class="btn o" href="${esc(d.website)}" target="_blank" rel="noopener">Website</a>`:''}${d.maps?`<a class="btn o" href="${esc(d.maps)}" target="_blank" rel="noopener">Maps</a>`:''}</div></article>`}).join('')||'<p>No places for this cuisine today.</p>';
+<dl><dt>Hours</dt><dd>${esc(d.hours)}</dd><dt>Price</dt><dd${d.no_price?' class="flag"':''}>${esc(price(d))}</dd><dt>Phone</dt><dd>${d.phone?`<a href="tel:${esc(d.phone.replace(/[^\d+]/g,''))}">${esc(d.phone)}</a>`:'None listed'}</dd><dt class="r8">For 8</dt><dd class="r8">Call to confirm for 8</dd></dl>
+<div class="btns">${d.phone?`<a class="btn" href="tel:${esc(d.phone.replace(/[^\d+]/g,''))}">Call</a>`:''}${d.website?`<a class="btn o" href="${esc(d.website)}" target="_blank" rel="noopener">Website</a>`:''}${d.maps?`<a class="btn o" href="${esc(d.maps)}" target="_blank" rel="noopener">Maps</a>`:''}${mbtn(d,'o')}</div></article>`}).join('')||'<p>No places for this cuisine today.</p>';
  if(idx.length&&!idx.includes(cur))show(idx[0]);else show(cur);
 }
-list.addEventListener('click',e=>{if(e.target.closest('a'))return;const c=e.target.closest('.pc');if(c){show(+c.dataset.i);svg.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'nearest'})}});
-svg.addEventListener('click',e=>{const p=e.target.closest('.pin');if(p)show(+p.dataset.i)});
+list.addEventListener('click',e=>{if(e.target.closest('a'))return;const c=e.target.closest('.pc');if(c){show(+c.dataset.i);(phone?document.querySelector('.top'):svg).scrollIntoView({behavior:smooth(),block:phone?'start':'nearest'})}});
+svg.addEventListener('click',e=>{const p=e.target.closest('.pin');if(p){show(+p.dataset.i);if(phone)card.scrollIntoView({behavior:smooth(),block:'nearest'})}});
+const topb=document.getElementById('top');addEventListener('scroll',()=>topb.classList.toggle('on',scrollY>900),{passive:true});topb.addEventListener('click',()=>scrollTo({top:0,behavior:smooth()}));
 svg.addEventListener('keydown',e=>{const p=e.target.closest('.pin');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+p.dataset.i)}});
 sortSel.addEventListener('change',render);filt.addEventListener('change',render);
 fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
@@ -199,7 +229,7 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{
  const g=new Date(j.generated_at);
  const gs=g.toLocaleString('en-CA',{timeZone:'America/Toronto',weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'});
  document.querySelector('h1').textContent=`Lunch near U of T, ${j.weekday} ${new Date(j.date+'T12:00').toLocaleDateString('en-CA',{month:'long',day:'numeric'})}`;
- document.getElementById('lede').textContent=`${j.count} places open at 11:30 within a 15-minute walk of the Medical Sciences Building (1 King's College Circle), about $25–30 per person. Thai first. Generated ${gs} (Toronto time); refreshed every morning except Monday.`;
+ document.getElementById('lede').textContent=phone?`${j.count} places open at 11:30, 15-min walk of Medical Sciences, about $25–30. Updated ${g.toLocaleString('en-CA',{timeZone:'America/Toronto',hour:'numeric',minute:'2-digit'})}.`:`${j.count} places open at 11:30 within a 15-minute walk of the Medical Sciences Building (1 King's College Circle), about $25–30 per person. Thai first. Generated ${gs} (Toronto time); refreshed every morning except Monday.`;
  const cs=[...new Set(D.map(d=>d.cuisine))].sort((a,b)=>(b==='Thai')-(a==='Thai')||a.localeCompare(b));
  filt.innerHTML='<option value="">All cuisines</option>'+cs.map(c=>`<option>${esc(c)}</option>`).join('');
  drawMap();cur=-1;render();
