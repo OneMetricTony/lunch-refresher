@@ -18,7 +18,7 @@ header p{margin:0;opacity:.92;max-width:75ch}
 .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;padding:20px 0}
 @media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
 #map{width:100%;height:auto;display:block;background:var(--card);border-radius:14px;touch-action:manipulation}
-#map text{font:600 11px Inter,sans-serif;fill:var(--mut)}
+#map{--tf:11px}#map text{font:600 11px Inter,sans-serif;fill:var(--mut)}
 .pin{cursor:pointer}.pin:focus{outline:none}.pin:focus .dot{stroke:var(--ink);stroke-width:3}
 .key{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mut);margin-top:8px}
 .key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:5px;vertical-align:-1px}
@@ -50,7 +50,7 @@ footer{color:var(--mut);font-size:13px;padding:24px 0 40px}
 header{padding:14px 0 12px}
 h1{font-size:25px}
 header p{font-size:14px;line-height:1.45}
-#map text{font-size:14px}
+#map{--tf:14px}
 #card{padding:14px 16px}
 #card h2{font-size:22px}
 .btns .btn{flex:1 1 auto;justify-content:center}
@@ -77,7 +77,8 @@ main.w{display:flex;flex-direction:column}
 .peek #peek{width:calc(44% - 10px);opacity:1;overflow-y:auto;padding:10px 10px 10px 11px}
 #peek .btns{flex-direction:column}
 .key{margin-top:6px;gap:12px;font-size:12px}
-main #card{margin:6px 0 0;transition:transform .3s cubic-bezier(.55,0,1,.45),opacity .24s ease-in,height .34s cubic-bezier(.4,0,.2,1),padding .34s cubic-bezier(.4,0,.2,1),margin .34s cubic-bezier(.4,0,.2,1)}
+main #card{margin:6px 0 0;transition:transform .34s cubic-bezier(.22,.8,.3,1),opacity .26s ease-out,height .34s cubic-bezier(.4,0,.2,1),padding .34s cubic-bezier(.4,0,.2,1),margin .34s cubic-bezier(.4,0,.2,1)}
+main #card.back{overflow:hidden}
 main #card.gone{overflow:hidden;padding-top:0;padding-bottom:0;margin-top:0;transition:transform .3s cubic-bezier(.55,0,1,.45),opacity .24s ease-in,height .34s cubic-bezier(.4,0,.2,1),padding .34s cubic-bezier(.4,0,.2,1),margin .34s cubic-bezier(.4,0,.2,1),visibility 0s .34s}
 }
 /* Wide screens: map on the left and the recommended card on the right; on scroll the card slides away, the map stretches to a full-width band that hangs at the top, and the tiles fill the width below. */
@@ -87,7 +88,7 @@ main.w{display:flex;flex-direction:column;position:relative}
 .mapw{position:sticky;top:0;z-index:6;background:var(--bg);margin:0 -16px;padding:14px 16px 8px}
 .mrow{display:flex;position:relative}
 #map{flex:none;width:56%;height:clamp(260px,36vh,400px);transition:opacity .18s ease}
-#map text{font-size:13px}
+#map{--tf:13px}
 .peek #map{width:56% !important}.peek #map,.easing #map{transition:width .45s ease,opacity .18s ease,height .34s cubic-bezier(.4,0,.2,1),min-height .34s cubic-bezier(.4,0,.2,1)}
 .small #map{height:clamp(220px,28vh,320px)}
 #peek{top:0;right:0;bottom:0;width:0;overflow:hidden;opacity:0;padding:0;font-size:14px;transition:width .45s ease,opacity .3s ease .12s}
@@ -102,7 +103,7 @@ main>h3{margin-top:calc(14px + var(--cx,0px));transition:margin-top .34s cubic-b
 .ctl{position:sticky;top:var(--mh,0px);z-index:5;background:var(--bg);margin:4px -16px 14px;padding:8px 16px;border-bottom:1px solid var(--line)}
 #list{grid-template-columns:repeat(auto-fill,minmax(340px,1fr))}
 }
-#card{will-change:transform,opacity;transition:transform .3s cubic-bezier(.55,0,1,.45),opacity .24s ease-in}
+#card{will-change:transform,opacity;transition:transform .34s cubic-bezier(.22,.8,.3,1),opacity .26s ease-out}
 #card.gone{transform:translateX(110%);opacity:0;visibility:hidden;pointer-events:none;transition:transform .3s cubic-bezier(.55,0,1,.45),opacity .24s ease-in,visibility 0s .3s}
 body{overflow-anchor:none}
 #peek{display:block;position:absolute;background:var(--card);border-radius:14px;border-left:5px solid var(--chili);line-height:1.35}
@@ -113,6 +114,8 @@ body{overflow-anchor:none}
 #peek .px{position:absolute;top:4px;right:4px;width:30px;height:30px;border:0;border-radius:50%;background:none;color:var(--mut);font:600 20px/1 Inter,sans-serif;cursor:pointer}
 .pc{scroll-margin-top:var(--stk,0px)}
 .dot{transition:opacity .35s ease}
+/* Map labels keep their on-screen size while the map zooms (--z is set by the camera). */
+#map text{font-size:calc(var(--tf) * var(--z,1))}
 .pin.off .dot{opacity:.1}
 @media(prefers-reduced-motion:reduce){.dot,#map,#peek,#card,#card.gone,main #card,main #card.gone,main>h3{transition:none}}
 #wk .route{fill:none;stroke:var(--chili);stroke-width:3;stroke-dasharray:.1 7;stroke-linecap:round}
@@ -247,17 +250,17 @@ const rate=d=>d.rating?`${d.rating.toFixed(1)} (${d.reviews.toLocaleString('en-C
 const price=d=>d.price?`${d.price} per person`:`No price on Google${d.price_level?' ('+d.price_level+')':''}`;
 function drawMap(){
  let s='';
- for(const [n,a,b] of roads){s+=`<line x1="${X(a[1])}" y1="${Y(a[0])}" x2="${X(b[1])}" y2="${Y(b[0])}" stroke="var(--road)" stroke-width="9" stroke-linecap="round"/>`;}
+ for(const [n,a,b] of roads){s+=`<line class="rd" x1="${X(a[1])}" y1="${Y(a[0])}" x2="${X(b[1])}" y2="${Y(b[0])}" stroke="var(--road)" stroke-width="9" stroke-linecap="round"/>`;}
  const near=roads.map(([n,a,b])=>{const x1=X(a[1]),y1=Y(a[0]),dx=X(b[1])-x1,dy=Y(b[0])-y1,t=Math.max(0,Math.min(1,((300-x1)*dx+(230-y1)*dy)/(dx*dx+dy*dy)));return {n,d:Math.hypot(x1+t*dx-300,y1+t*dy-230),ang:Math.atan2(dy,dx)*180/Math.PI}}).sort((p,q)=>p.d-q.d)[0];
  const msbAng=Math.abs(near.ang)>90?near.ang+180:near.ang;
  for(const [n,a,b] of roads){let f=.5;if(n===near.n){const P=t=>Math.hypot(X(a[1])+(X(b[1])-X(a[1]))*t-300,Y(a[0])+(Y(b[0])-Y(a[0]))*t-230);f=P(.2)>P(.8)?.2:.8}
- const mx=X(a[1])+(X(b[1])-X(a[1]))*f,my=Y(a[0])+(Y(b[0])-Y(a[0]))*f;const ang=Math.atan2(Y(b[0])-Y(a[0]),X(b[1])-X(a[1]))*180/Math.PI;const r=Math.abs(ang)>90?ang+180:ang;s+=`<text x="${mx}" y="${my-8}" text-anchor="middle" transform="rotate(${r} ${mx} ${my-8})">${n}</text>`;}
+ const mx=X(a[1])+(X(b[1])-X(a[1]))*f,my=Y(a[0])+(Y(b[0])-Y(a[0]))*f;const ang=Math.atan2(Y(b[0])-Y(a[0]),X(b[1])-X(a[1]))*180/Math.PI;const r=Math.abs(ang)>90?ang+180:ang;s+=`<text class="lr" data-r="${r}" data-x="${mx}" data-y="${my-8}" x="${mx}" y="${my-8}" text-anchor="middle" transform="rotate(${r} ${mx} ${my-8})">${n}</text>`;}
  s+=`<circle cx="300" cy="230" r="94" fill="none" stroke="var(--line)" stroke-dasharray="4 5"/><circle cx="300" cy="230" r="188" fill="none" stroke="var(--line)" stroke-dasharray="4 5"/>`;
- s+=`<text x="300" y="132" text-anchor="middle">~7 min</text><text x="300" y="38" text-anchor="middle">~15 min</text>`;
+ s+=`<text class="lr" data-r="0" data-u="1" data-x="300" data-y="132" x="300" y="132" text-anchor="middle">~7 min</text><text class="lr" data-r="0" data-u="1" data-x="300" data-y="38" x="300" y="38" text-anchor="middle">~15 min</text>`;
  const order=D.map((d,i)=>i).sort((a,b)=>D[a].thai-D[b].thai);
  for(const i of order){const d=D[i];s+=`<g class="pin" tabindex="0" data-i="${i}" role="button" aria-label="${esc(d.name)}"><circle class="hit" cx="${X(d.lng)}" cy="${Y(d.lat)}" r="18"/><circle class="dot" cx="${X(d.lng)}" cy="${Y(d.lat)}" r="${d.thai?(phone?13:10):(phone?10:7)}" fill="${col(d)}" stroke="var(--bg)" stroke-width="2"/></g>`;}
- s+=`<g transform="rotate(${msbAng.toFixed(1)} 300 230)"><rect x="292" y="222" width="16" height="16" rx="3" fill="var(--ink)"/><text x="300" y="213" text-anchor="middle" style="fill:var(--ink)">Medical Sciences</text></g>`;
- svg.innerHTML=s;
+ s+=`<g class="lr" data-r="${msbAng.toFixed(1)}" data-x="300" data-y="230" transform="rotate(${msbAng.toFixed(1)} 300 230)"><rect class="msr" x="292" y="222" width="16" height="16" rx="3" fill="var(--ink)"/><text x="300" y="213" text-anchor="middle" style="fill:var(--ink)">Medical Sciences</text></g>`;
+ svg.innerHTML=`<g id="world">${s}</g>`;world=svg.firstChild;dots=[...svg.querySelectorAll('.pin')].map(p=>[p.querySelector('.dot'),p.querySelector('.hit'),+p.querySelector('.dot').getAttribute('r')]);lastZ=lastRot=null;cam=null;camKey=null;
 }
 const labMsg=d=>d.msg||`Hi everyone! We will be having our lab lunch at 11:30 at ${d.name}. Hope to see you there! ${(d.maps||'').split('&g_mp=')[0]}`;
 const mbtn=(d,cls)=>`<button type="button" class="btn ${cls} copy" data-i="${D.indexOf(d)}">Copy email message</button>`;
@@ -303,19 +306,53 @@ function openPeek(i){const d=D[i];if(!d)return;
  const x=X(d.lng),y=Y(d.lat),a=mrow.clientWidth*.56/Math.max(svg.clientHeight,peekH);
  let w=Math.max(Math.abs(x-300)+110,(Math.abs(y-230)+110)*a,200),h=w/a;
  setView(`${((x+300)/2-w/2).toFixed(1)} ${((y+230)/2-h/2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`,()=>walk(i));}
-// Swap the map's zoom behind a short fade so it eases rather than jumps.
-let swapping=false,BB=null;
-function setView(vb,then){clearTimeout(setView.t);if(smooth()==='auto'){svg.setAttribute('viewBox',vb);then&&then();return}
- swapping=true;svg.style.opacity='.25';setView.t=setTimeout(()=>{svg.setAttribute('viewBox',vb);svg.style.opacity='';swapping=false;then&&then()},180);}
+// The map's view is a camera: a centre, a box that must fit, a rotation. Every frame turns it into a viewBox for the map's actual shape, so it never pops while the map changes size.
+let u0=0,BB=null,world=null,dots=[],cam=null,camA=null,camT0=0,camThen=null,camRAF=0,camUntil=0,camRot=0,lastZ=null,lastRot=null,camKey=null,camWait=0;
+const DUR=380,ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2,aspect=()=>svg.clientWidth/Math.max(1,svg.clientHeight);
+const wOf=(c,a)=>c.cover?Math.min(c.W,c.H*a):Math.max(c.W,c.H*a);
+function camNow(a){if(!camA)return cam;const e=ease(Math.min(1,(performance.now()-camT0)/DUR)),wa=wOf(camA,a),wb=wOf(cam,a);let dr=((cam.rot-camA.rot)%180+270)%180-90;
+ const w=Math.exp(Math.log(wa)+(Math.log(wb)-Math.log(wa))*e);return {cx:camA.cx+(cam.cx-camA.cx)*e,cy:camA.cy+(cam.cy-camA.cy)*e,W:w,H:w/a,rot:camA.rot+dr*e,cover:false}}
+function camTo(t,then){const a=aspect();camThen=then||null;
+ if(!cam||smooth()==='auto'){cam=t;camA=null;paint();camThen=null;then&&then();return}
+ const n=camNow(a);camA={cx:n.cx,cy:n.cy,W:wOf(n,a),H:wOf(n,a)/a,rot:n.rot,cover:false};cam=t;camT0=performance.now();camLoop(DUR)}
+function camLoop(ms){camUntil=Math.max(camUntil,performance.now()+ms);if(!camRAF)camRAF=requestAnimationFrame(function st(){paint();if(performance.now()<camUntil)camRAF=requestAnimationFrame(st);else camRAF=0})}
+function paint(){if(!cam||!world)return;const a=aspect();if(!isFinite(a)||a<=0)return;
+ if(camA&&performance.now()-camT0>=DUR){camA=null;const f=camThen;camThen=null;f&&setTimeout(f)}
+ const c=camNow(a),w=camA?c.W:wOf(c,a),h=w/a;camRot=c.rot;
+ svg.setAttribute('viewBox',`${(c.cx-w/2).toFixed(1)} ${(c.cy-h/2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`);
+ world.setAttribute('transform',Math.abs(c.rot)<.05?'':`rotate(${(-c.rot).toFixed(2)} ${c.cx.toFixed(1)} ${c.cy.toFixed(1)})`);
+ const upp=w/Math.max(1,svg.clientWidth);if(!u0&&!gone&&!camA&&!peeking)u0=upp;const z=upp/(u0||upp);if(lastZ!==null&&Math.abs(z/lastZ-1)>.01)lastRot=null;
+ // Labels turn back upright (road names flip rather than read upside down).
+ if(lastRot===null||Math.abs(c.rot-lastRot)>.05){lastRot=c.rot;for(const l of world.querySelectorAll('.lr')){const r=+l.dataset.r;let q=l.dataset.u?c.rot:r;while(q-c.rot>90)q-=180;while(q-c.rot<=-90)q+=180;l.setAttribute('transform',(q?`rotate(${q.toFixed(1)} ${l.dataset.x} ${l.dataset.y})`:''))}}
+ // Text keeps its size and dots grow only a little as the map zooms in.
+ if(lastZ===null||Math.abs(z/lastZ-1)>.01){lastZ=z;svg.style.setProperty('--z',Math.max(.3,Math.min(1.3,z)).toFixed(3));const k=Math.pow(Math.min(1.3,z),.6);
+  for(const [d,ht,r] of dots){d.setAttribute('r',(r*k).toFixed(2));ht.setAttribute('r',(18*Math.max(k,.5)).toFixed(1))}
+  world.querySelector('.msr')?.setAttribute('transform',`translate(300 230) scale(${Math.pow(Math.min(1.3,z),.75).toFixed(3)}) translate(-300 -230)`);
+  for(const l of world.querySelectorAll('.rd'))l.setAttribute('stroke-width',(9*Math.pow(Math.min(1.3,z),.7)).toFixed(2))}}
+function setView(vb,then){const [x,y,w,h]=vb.split(' ').map(Number);camKey='peek';clearTimeout(camWait);camTo({cx:x+w/2,cy:y+h/2,W:w,H:h,rot:0,cover:false},then);camLoop(520)}
+// Starting view: the whole drawn map; once scrolled on a phone the shorter band is filled (cropped round the centre).
+function homeBox(g){if(mq.matches||!D.length)return {cx:300,cy:230,W:600,H:470,rot:0,cover:!!g&&mq.matches};fullVB();return {cx:BB.cx,cy:BB.cy,W:BB.w,H:BB.h,rot:0,cover:false}}
+// Places on screen: try angles and keep the one that lets their dots fill this map's shape best (small turns preferred); add the Medical Sciences marker when it costs little.
+function fitBox(ids){const a=aspect(),pad=mq.matches?34:28,MIN=mq.matches?190:240;
+ const best=pts=>{let b=null;for(let d=-75;d<=75;d+=5){const t=d*Math.PI/180,co=Math.cos(t),si=Math.sin(t);let u0=1e9,u1=-1e9,v0=1e9,v1=-1e9;
+  for(const [x,y] of pts){const u=x*co+y*si,v=-x*si+y*co;if(u<u0)u0=u;if(u>u1)u1=u;if(v<v0)v0=v;if(v>v1)v1=v}
+  const W=u1-u0+2*pad,H=v1-v0+2*pad,sc=Math.max(W,H*a,MIN)*(1+.2*Math.abs(d)/45);
+  if(!b||sc<b.sc-1e-6){const uc=(u0+u1)/2,vc=(v0+v1)/2;b={sc,cx:uc*co-vc*si,cy:uc*si+vc*co,W:Math.max(W,MIN),H:Math.max(H,MIN/a),rot:d,cover:false}}}return b};
+ const P=ids.map(i=>[X(D[i].lng),Y(D[i].lat)]),b0=best(P),b1=best(P.concat([[300,230]]));return b1.sc<=b0.sc*1.4?b1:b0}
+// Follow the list: re-aim only when the set of cards on screen changes, a moment after scrolling settles.
+function follow(lit){if(peeking||!world)return;const ids=[...lit].sort((p,q)=>p-q),key=!gone?'home0':ids.length?'L'+ids.join(','):'home1';
+ if(key===camKey)return;camKey=key;clearTimeout(camWait);
+ if(key==='home0'){camTo(homeBox(false));return}
+ camWait=setTimeout(()=>{if(peeking||camKey!==key)return;camTo(ids.length?fitBox(ids):homeBox(true))},key==='home1'&&!cam?0:160)}
 // Wide band: fit the places' height and let extra width show more of the map sideways.
 function fullVB(){if(mq.matches||!D.length)return FULL;
  if(!BB){const xs=D.map(d=>X(d.lng)).concat(300),ys=D.map(d=>Y(d.lat)).concat(230);const x0=Math.min(...xs)-30,x1=Math.max(...xs)+30,y0=Math.min(...ys)-28,y1=Math.max(...ys)+28;BB={cx:(x0+x1)/2,cy:(y0+y1)/2,w:x1-x0,h:y1-y0}}
  const a=svg.clientWidth/Math.max(1,svg.clientHeight),w=Math.max(BB.w,BB.h*a),h=w/a;
  return `${(BB.cx-w/2).toFixed(1)} ${(BB.cy-h/2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`;}
-function closePeek(){if(!peeking)return;peeking=false;peekH=0;clearTimeout(walk.t);mapw.classList.remove('peek');
+function closePeek(){if(!peeking)return;peeking=false;camKey=null;camLoop(520);peekH=0;clearTimeout(walk.t);mapw.classList.remove('peek');
  const g=svg.querySelector('#wk');if(g){g.classList.add('bye');setTimeout(()=>g.remove(),350)}
  const nar=mq.matches;if(!nar){mapw.classList.add('easing');svg.style.width='100%';onScroll()}
- setTimeout(()=>{if(peeking)return;mapw.classList.remove('easing');setView(fullVB(),onScroll)},nar?(g?200:0):480);}
+ setTimeout(()=>{if(peeking)return;mapw.classList.remove('easing');camLoop(100);onScroll()},nar?(g?200:0):480);}
 peekEl.addEventListener('click',e=>{if(e.target.closest('.px'))closePeek()});
 function walk(i){const d=D[i];if(!d)return;
  svg.querySelector('#wk')?.remove();clearTimeout(walk.t);
@@ -323,34 +360,36 @@ function walk(i){const d=D[i];if(!d)return;
  const s=Math.max(.8,svg.viewBox.baseVal.width/Math.max(1,peeking?mrow.clientWidth*.56:svg.clientWidth)*(mq.matches?1.4:1.6)),still=smooth()==='auto',dur=+(1.2+Math.min(1,d.walk_min/15)*1.3).toFixed(2);
  const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.id='wk';g.setAttribute('pointer-events','none');
  g.innerHTML=`<defs><mask id="wkm" maskUnits="userSpaceOnUse" x="-200" y="-200" width="1000" height="900"><path d="${rt}" stroke="#fff" stroke-width="14" fill="none" stroke-dasharray="${len} ${len}" stroke-dashoffset="${still?0:len}">${still?'':`<animate attributeName="stroke-dashoffset" from="${len}" to="0" dur="${dur}s" fill="freeze" begin="indefinite"/>`}</path></mask></defs><path class="route" d="${rt}" mask="url(#wkm)"/>
-<g${still?` transform="translate(${x} ${y})"`:' transform="translate(300 230)"'}>${still?'':`<animateMotion path="M0 0L${(x-300).toFixed(1)} ${(y-230).toFixed(1)}" dur="${dur}s" fill="freeze" begin="indefinite"/>`}<g transform="scale(${(x<300?-s:s).toFixed(2)} ${s.toFixed(2)})"><g class="${still?'cheer':'walk'}"><ellipse class="sh" cx="0" cy="0" rx="7" ry="2.4"/><g class="hop"><g class="lg l1"><path d="M-3.6 -11L-0.3999999999999999 -11L0 -3.2L-4.2 -3.2Z" fill="#1e2233"/><rect x="-4.2" y="-3.6" width="5.2" height="3.4" rx="1.4" fill="#111"/></g><g class="lg l2"><path d="M0.3999999999999999 -11L3.6 -11L4 -3.2L-0.20000000000000018 -3.2Z" fill="#1e2233"/><rect x="-0.20000000000000018" y="-3.6" width="5.2" height="3.4" rx="1.4" fill="#111"/></g><g class="am a1"><line x1="-4" y1="-20" x2="-6" y2="-13.8" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="-6.3" cy="-12.6" r="1.25" fill="#f6dcc8"/></g><rect x="-5.6" y="-21.6" width="11.2" height="11.2" rx="2.6" fill="#3b3b3e"/><rect x="1.8" y="-21.2" width="3.6" height="10.6" rx="1.8" fill="#2b2b2e"/><line x1="3.6" y1="-22" x2="-5.6" y2="-13.6" stroke="#111" stroke-width=".9"/><rect x="-8.6" y="-14.6" width="4.6" height="4" rx="1" fill="#111"/><g class="bun"><ellipse cx="-0.5" cy="-28.4" rx="6.1" ry="6.4" fill="#3a2a22"/><circle cx="-5" cy="-23.9" r="2.5" fill="#3a2a22"/><path d="M-6.6 -25.4q-1.4-.2-1.9.8" stroke="#3a2a22" stroke-width="0.5" fill="none" stroke-linecap="round"/><path d="M-6.9 -23.2q-1.2.6-1 1.6" stroke="#3a2a22" stroke-width="0.45" fill="none" stroke-linecap="round"/></g><path d="M0.4 -33.7C3.9 -33.7 5.8 -31.4 5.8 -28.4C5.8 -25.4 3.6 -22.5 0.5 -22.1C-2.6 -22.5 -4.9 -25.4 -4.9 -28.4C-4.9 -31.4 -3.1 -33.7 0.4 -33.7Z" fill="#f6dcc8"/><path d="M-1.6 -29.3q.8-.5 1.5-.1M1.9 -29.4q.8-.4 1.5.1" stroke="#4a3530" stroke-width=".45" fill="none" stroke-linecap="round"/><g class="fw"><ellipse cx="-0.85" cy="-27.4" rx=".62" ry=".86" fill="#1d1320"/><ellipse cx="2.65" cy="-27.4" rx=".62" ry=".86" fill="#1d1320"/><circle cx="-0.62" cy="-27.75" r=".24" fill="#fff"/><circle cx="2.88" cy="-27.75" r=".24" fill="#fff"/><path d="M0.45 -24.5q.65.5 1.3 0" stroke="#1d1320" stroke-width=".5" fill="none" stroke-linecap="round"/></g><g class="fc"><path d="M-1.5 -27.1q.65-.95 1.3 0M2 -27.1q.65-.95 1.3 0" stroke="#1d1320" stroke-width=".55" fill="none" stroke-linecap="round"/><path d="M-0.15 -25q1 1.9 2.1 0z" fill="#8a2b3e"/></g><ellipse cx="-2.3" cy="-25.6" rx="1.05" ry=".62" fill="#f39aac" opacity=".55"/><ellipse cx="4.1" cy="-25.6" rx="1" ry=".6" fill="#f39aac" opacity=".55"/><path d="M1.25 -26.2l.15.5" stroke="#d8a990" stroke-width=".4" stroke-linecap="round"/><rect x="-6.4" y="-23.6" width="12.8" height="4.8" rx="2.4" fill="#cfc9c2"/><path d="M-5 -21.6h10" stroke="#b9b2aa" stroke-width=".6"/><g class="tas"><path d="M1 -20.4h3.6l.8 5.6h-4z" fill="#cfc9c2"/><path d="M1.6 -14.8v1.6M2.7 -14.8v1.8M3.8 -14.8v1.6M4.8 -14.8v1.4" stroke="#b9b2aa" stroke-width=".55" stroke-linecap="round"/></g><path d="M-4.8 -27.4C-5.4 -32.2 -2.6 -34.6 0.6 -34.6C3.9 -34.6 6.5 -32.2 5.7 -27.4C5 -30 3 -31.6 0.4 -32.2C-2.2 -31.6 -4.2 -30 -4.8 -27.4Z" fill="#3a2a22"/><path d="M0.4 -32.2q-3 .8-4.4 5.6" stroke="#3a2a22" stroke-width="0.7" fill="none" stroke-linecap="round"/><path d="M0.4 -32.2q3.2.8 4.9 5.6" stroke="#3a2a22" stroke-width="0.7" fill="none" stroke-linecap="round"/><path d="M0.4 -32.2q-1.6 1-2.2 3M0.4 -32.2q1.7 1 2.4 3" stroke="#3a2a22" stroke-width=".4" fill="none" stroke-linecap="round" opacity=".85"/><path d="M-2.4 -33q2-1.1 4.2-.5" stroke="#5a4034" stroke-width=".7" fill="none" stroke-linecap="round" opacity=".8"/><path d="M-4.8 -28.6q-1.1 4.4.2 7.4" stroke="#3a2a22" stroke-width="1.25" fill="none" stroke-linecap="round"/><path d="M-4 -29.4q-.4 3 .5 5" stroke="#3a2a22" stroke-width="0.6" fill="none" stroke-linecap="round"/><path d="M5.7 -28.6q1 4.4-.4 7.4" stroke="#3a2a22" stroke-width="1.25" fill="none" stroke-linecap="round"/><path d="M4.9 -29.5q.4 2.9-.4 5.1" stroke="#3a2a22" stroke-width="0.6" fill="none" stroke-linecap="round"/><g class="am a2"><line x1="4" y1="-20" x2="6" y2="-13.8" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="6.3" cy="-12.6" r="1.25" fill="#f6dcc8"/></g><g class="up"><line x1="-4.4" y1="-20.5" x2="-10.6" y2="-31.6" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="-11.3" cy="-32.8" r="1.3" fill="#f6dcc8"/><line x1="4.8" y1="-20.5" x2="11.2" y2="-31.6" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="11.9" cy="-32.8" r="1.3" fill="#f6dcc8"/></g></g></g></g></g></g>`;
- svg.appendChild(g);
+<g${still?` transform="translate(${x} ${y})"`:' transform="translate(300 230)"'}>${still?'':`<animateMotion path="M0 0L${(x-300).toFixed(1)} ${(y-230).toFixed(1)}" dur="${dur}s" fill="freeze" begin="indefinite"/>`}<g transform="rotate(${(camRot||0).toFixed(1)}) scale(${(x<300?-s:s).toFixed(2)} ${s.toFixed(2)})"><g class="${still?'cheer':'walk'}"><ellipse class="sh" cx="0" cy="0" rx="7" ry="2.4"/><g class="hop"><g class="lg l1"><path d="M-3.6 -11L-0.3999999999999999 -11L0 -3.2L-4.2 -3.2Z" fill="#1e2233"/><rect x="-4.2" y="-3.6" width="5.2" height="3.4" rx="1.4" fill="#111"/></g><g class="lg l2"><path d="M0.3999999999999999 -11L3.6 -11L4 -3.2L-0.20000000000000018 -3.2Z" fill="#1e2233"/><rect x="-0.20000000000000018" y="-3.6" width="5.2" height="3.4" rx="1.4" fill="#111"/></g><g class="am a1"><line x1="-4" y1="-20" x2="-6" y2="-13.8" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="-6.3" cy="-12.6" r="1.25" fill="#f6dcc8"/></g><rect x="-5.6" y="-21.6" width="11.2" height="11.2" rx="2.6" fill="#3b3b3e"/><rect x="1.8" y="-21.2" width="3.6" height="10.6" rx="1.8" fill="#2b2b2e"/><line x1="3.6" y1="-22" x2="-5.6" y2="-13.6" stroke="#111" stroke-width=".9"/><rect x="-8.6" y="-14.6" width="4.6" height="4" rx="1" fill="#111"/><g class="bun"><ellipse cx="-0.5" cy="-28.4" rx="6.1" ry="6.4" fill="#3a2a22"/><circle cx="-5" cy="-23.9" r="2.5" fill="#3a2a22"/><path d="M-6.6 -25.4q-1.4-.2-1.9.8" stroke="#3a2a22" stroke-width="0.5" fill="none" stroke-linecap="round"/><path d="M-6.9 -23.2q-1.2.6-1 1.6" stroke="#3a2a22" stroke-width="0.45" fill="none" stroke-linecap="round"/></g><path d="M0.4 -33.7C3.9 -33.7 5.8 -31.4 5.8 -28.4C5.8 -25.4 3.6 -22.5 0.5 -22.1C-2.6 -22.5 -4.9 -25.4 -4.9 -28.4C-4.9 -31.4 -3.1 -33.7 0.4 -33.7Z" fill="#f6dcc8"/><path d="M-1.6 -29.3q.8-.5 1.5-.1M1.9 -29.4q.8-.4 1.5.1" stroke="#4a3530" stroke-width=".45" fill="none" stroke-linecap="round"/><g class="fw"><ellipse cx="-0.85" cy="-27.4" rx=".62" ry=".86" fill="#1d1320"/><ellipse cx="2.65" cy="-27.4" rx=".62" ry=".86" fill="#1d1320"/><circle cx="-0.62" cy="-27.75" r=".24" fill="#fff"/><circle cx="2.88" cy="-27.75" r=".24" fill="#fff"/><path d="M0.45 -24.5q.65.5 1.3 0" stroke="#1d1320" stroke-width=".5" fill="none" stroke-linecap="round"/></g><g class="fc"><path d="M-1.5 -27.1q.65-.95 1.3 0M2 -27.1q.65-.95 1.3 0" stroke="#1d1320" stroke-width=".55" fill="none" stroke-linecap="round"/><path d="M-0.15 -25q1 1.9 2.1 0z" fill="#8a2b3e"/></g><ellipse cx="-2.3" cy="-25.6" rx="1.05" ry=".62" fill="#f39aac" opacity=".55"/><ellipse cx="4.1" cy="-25.6" rx="1" ry=".6" fill="#f39aac" opacity=".55"/><path d="M1.25 -26.2l.15.5" stroke="#d8a990" stroke-width=".4" stroke-linecap="round"/><rect x="-6.4" y="-23.6" width="12.8" height="4.8" rx="2.4" fill="#cfc9c2"/><path d="M-5 -21.6h10" stroke="#b9b2aa" stroke-width=".6"/><g class="tas"><path d="M1 -20.4h3.6l.8 5.6h-4z" fill="#cfc9c2"/><path d="M1.6 -14.8v1.6M2.7 -14.8v1.8M3.8 -14.8v1.6M4.8 -14.8v1.4" stroke="#b9b2aa" stroke-width=".55" stroke-linecap="round"/></g><path d="M-4.8 -27.4C-5.4 -32.2 -2.6 -34.6 0.6 -34.6C3.9 -34.6 6.5 -32.2 5.7 -27.4C5 -30 3 -31.6 0.4 -32.2C-2.2 -31.6 -4.2 -30 -4.8 -27.4Z" fill="#3a2a22"/><path d="M0.4 -32.2q-3 .8-4.4 5.6" stroke="#3a2a22" stroke-width="0.7" fill="none" stroke-linecap="round"/><path d="M0.4 -32.2q3.2.8 4.9 5.6" stroke="#3a2a22" stroke-width="0.7" fill="none" stroke-linecap="round"/><path d="M0.4 -32.2q-1.6 1-2.2 3M0.4 -32.2q1.7 1 2.4 3" stroke="#3a2a22" stroke-width=".4" fill="none" stroke-linecap="round" opacity=".85"/><path d="M-2.4 -33q2-1.1 4.2-.5" stroke="#5a4034" stroke-width=".7" fill="none" stroke-linecap="round" opacity=".8"/><path d="M-4.8 -28.6q-1.1 4.4.2 7.4" stroke="#3a2a22" stroke-width="1.25" fill="none" stroke-linecap="round"/><path d="M-4 -29.4q-.4 3 .5 5" stroke="#3a2a22" stroke-width="0.6" fill="none" stroke-linecap="round"/><path d="M5.7 -28.6q1 4.4-.4 7.4" stroke="#3a2a22" stroke-width="1.25" fill="none" stroke-linecap="round"/><path d="M4.9 -29.5q.4 2.9-.4 5.1" stroke="#3a2a22" stroke-width="0.6" fill="none" stroke-linecap="round"/><g class="am a2"><line x1="4" y1="-20" x2="6" y2="-13.8" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="6.3" cy="-12.6" r="1.25" fill="#f6dcc8"/></g><g class="up"><line x1="-4.4" y1="-20.5" x2="-10.6" y2="-31.6" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="-11.3" cy="-32.8" r="1.3" fill="#f6dcc8"/><line x1="4.8" y1="-20.5" x2="11.2" y2="-31.6" stroke="#3b3b3e" stroke-width="3" stroke-linecap="round"/><circle cx="11.9" cy="-32.8" r="1.3" fill="#f6dcc8"/></g></g></g></g></g></g>`;
+ (world||svg).appendChild(g);
  if(!still){g.querySelectorAll('animate,animateMotion').forEach(a=>a.beginElement());walk.t=setTimeout(()=>g.querySelector('.walk')?.setAttribute('class','cheer'),dur*1000);}}
 // Phone: map sticks to the top, the big card slides right and fades with scroll, and only pins whose list cards are on screen stay lit.
 const mq=matchMedia('(max-width:900px)'),sumbox=document.getElementById('sumbox'),mainEl=document.querySelector('main'),mapw=document.querySelector('.mapw'),ctl=document.querySelector('.ctl'),rs=document.documentElement.style;
-let tick=0,cardP=0,gone=false;
+let tick=0,cardP=0,gone=false,lockT=0;
 // The first bit of scroll sends the card off quickly and folds its space, leaving the map band on top and the tiles under it; back at the very top it returns.
-function setGone(g){gone=g;cardP=g?1:0;clearTimeout(setGone.t);
+function setGone(g){gone=g;cardP=g?1:0;clearTimeout(setGone.t);lockT=performance.now()+380;clearTimeout(setGone.u);setGone.u=setTimeout(onScroll,400);if(!g&&scrollY>0)scrollTo(0,0);
  // The map band shrinks toward the top (its bottom edge rises), cropped around the map's centre; keep the sticky offsets in step while it moves.
- mapw.classList.toggle('small',g);if(mq.matches)svg.setAttribute('preserveAspectRatio',g?'xMidYMid slice':'xMidYMid meet');
+ mapw.classList.toggle('small',g);camLoop(520);
  const t0=performance.now();(function f(){onScroll();if(performance.now()-t0<480)requestAnimationFrame(f)})();
- if(mq.matches){if(g){card.style.height=card.offsetHeight+'px';card.offsetHeight;card.classList.add('gone');card.style.height='0px'}
-  else{card.classList.remove('gone');card.style.height='';const h=card.offsetHeight;card.style.height='0px';card.offsetHeight;card.style.height=h+'px';setGone.t=setTimeout(()=>{if(!gone)card.style.height=''},360)}}
+ if(mq.matches){if(g){card.classList.remove('back');card.style.height=card.offsetHeight+'px';card.offsetHeight;card.classList.add('gone');card.style.height='0px'}
+  else{card.classList.add('back');card.classList.remove('gone');card.style.height='';const h=card.offsetHeight;card.style.height='0px';card.offsetHeight;card.style.height=h+'px';setGone.t=setTimeout(()=>{card.classList.remove('back');if(!gone)card.style.height=''},360)}}
  else{card.style.height='';card.classList.toggle('gone',g);if(g)rs.setProperty('--cx','0px');
-  if(!peeking){mapw.classList.add('easing');svg.style.width=g?'100%':'56%';setGone.t=setTimeout(()=>{mapw.classList.remove('easing');if(!peeking)setView(fullVB())},smooth()==='auto'?0:460)}}}
+  if(!peeking){mapw.classList.add('easing');svg.style.width=g?'100%':'56%';setGone.t=setTimeout(()=>{mapw.classList.remove('easing');camLoop(60)},smooth()==='auto'?0:460)}}}
 function onScroll(){if(!tick){tick=1;(document.hidden?setTimeout:requestAnimationFrame)(upd)}}
 function upd(){tick=0;
  const nar=mq.matches,mh=mapw.offsetHeight,ch=ctl.offsetHeight;rs.setProperty('--mh',mh+'px');rs.setProperty('--stk',(mh+ch+8)+'px');
  if(nar){card.style.top='';svg.style.width='';svg.style.minHeight=''}
  else{const bt=sumbox.offsetTop+sumbox.offsetHeight;card.style.top=bt+'px';const fl=Math.max(peeking?peekH:0,gone?0:Math.min(card.offsetHeight,560));svg.style.minHeight=fl?fl+'px':'';if(!gone)rs.setProperty('--cx',Math.max(0,card.offsetHeight+14-mapw.offsetHeight)+'px')}
- const want=gone?scrollY>2:scrollY>12;if(want!==gone)setGone(want);
- if(!nar&&!peeking&&!mapw.classList.contains('easing')){svg.style.width=gone?'100%':'56%';if(!swapping)svg.setAttribute('viewBox',fullVB())}
+ // Hysteresis plus a short lock after each change, so the card never flickers between states near the top.
+ const want=gone?scrollY>2:scrollY>12;if(want!==gone&&performance.now()>=lockT)setGone(want);
+ if(!nar&&!peeking&&!mapw.classList.contains('easing')){svg.style.width=gone?'100%':'56%'}
  if(peeking&&Math.abs(scrollY-peekY)>220)closePeek();
  const rt=ctl.getBoundingClientRect().bottom,vh=innerHeight,on=list.getBoundingClientRect().top<(mh+ch+vh)/2,lit=new Set();
  if(on)for(const c of list.children){const r=c.getBoundingClientRect();if(r.bottom<=rt)continue;if(r.top>=vh)break;lit.add(+c.dataset.i)}
  svg.querySelectorAll('.pin').forEach(p=>{const i=+p.dataset.i;p.classList.toggle('off',on&&!lit.has(i)&&i!==cur)});
+ follow(on?lit:new Set());paint();
 }
-addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);mq.addEventListener('change',()=>{closePeek();card.style.height=gone&&mq.matches?'0px':'';svg.setAttribute('preserveAspectRatio',gone&&mq.matches?'xMidYMid slice':'xMidYMid meet');svg.setAttribute('viewBox',FULL);onScroll()});
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{if(!gone)u0=0;onScroll()});mq.addEventListener('change',()=>{closePeek();card.style.height=gone&&mq.matches?'0px':'';BB=null;cam=null;camKey=null;u0=0;onScroll()});
 const topb=document.getElementById('top');addEventListener('scroll',()=>topb.classList.toggle('on',scrollY>900),{passive:true});topb.addEventListener('click',()=>scrollTo({top:0,behavior:smooth()}));
 svg.addEventListener('keydown',e=>{const p=e.target.closest('.pin');if(p&&(e.key==='Enter'||e.key===' ')){e.preventDefault();show(+p.dataset.i)}});
 sortSel.addEventListener('change',render);filt.addEventListener('change',render);
