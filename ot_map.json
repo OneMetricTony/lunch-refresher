@@ -1,0 +1,387 @@
+{
+ "Koh Lipe Thai Kitchen": {
+  "url": "https://www.opentable.ca/r/koh-lipe-thai-downtown-toronto",
+  "confidence": "high",
+  "note": "OT listing 'Koh Lipe Thai - Downtown'; address not shown in snippet; found as /r/ form, kept as found"
+ },
+ "LHAO Thai Chinese by Koh Lipe": {
+  "url": "https://www.opentable.ca/r/lhao-toronto",
+  "confidence": "high",
+  "note": "OT listing Lhao; address not seen in snippet; found as /r/ form, kept as found"
+ },
+ "555 Boat Noodles - Thai Mart": {
+  "url": "https://www.opentable.ca/r/555-boat-noodles-toronto",
+  "confidence": "high",
+  "note": "OT listing 555 Boat Noodles - Thai Mart (Thai Mart location); found as /r/ form, kept as found"
+ },
+ "Hi Hoi Tod Thai Street Food": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Evergreen Thai Kitchen and Bar": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Bangkok Garden": {
+  "url": "https://www.opentable.ca/r/bangkok-garden",
+  "confidence": "high",
+  "note": "site reservations page also; 18 Elm; found as /r/ form, kept as found"
+ },
+ "Som Tum Jinda Kensington": {
+  "url": "https://www.opentable.ca/r/som-tum-jinda-kensington-toronto",
+  "confidence": "high",
+  "note": "; found as /r/ form, kept as found"
+ },
+ "Teow Tem Toh": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Evviva Breakfast and Lunch": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Light Cafe": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Hong Shing Restaurant": {
+  "url": null,
+  "confidence": "high",
+  "note": "uses Tock"
+ },
+ "Bread and Bowl": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Nando's PERi-PERi": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "LALA Spicy Lab Downtown 辣辣冒菜": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "小城故事 Town Story BBQ": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Deer Garden Signatures Toronto": {
+  "url": null,
+  "confidence": "high",
+  "note": "OT 'Signatures Restaurant' is a different restaurant"
+ },
+ "Mother's Dumplings": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "New Sky Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "A Szechuan Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "来福砂锅王 Fortune King Hotpot": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Grandma Kitchen": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Mr. Fish": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Cheng Du Street Food": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Asian Legend": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Swatow Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "J & C RESTAURANT 聚味轩": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Yueh Tung Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Rol San Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Dim Sum King Seafood Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "New Treasure Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Rosewood Asian Cuisine": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Fran's Restaurant": {
+  "url": "https://www.opentable.ca/r/frans-restaurant-toronto",
+  "confidence": "low",
+  "note": "Fran's has several branches; branch not confirmed as 20 College; found as /r/ form, kept as found"
+ },
+ "Gallery Grill": {
+  "url": "https://www.opentable.ca/r/gallery-grill-toronto",
+  "confidence": "high",
+  "note": "; found as /r/ form, kept as found"
+ },
+ "Petra Ave Market": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Magical Taste of China": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "The Host Fine Indian Cuisine (Toronto)": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Matagali Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Mercatto": {
+  "url": "https://www.opentable.ca/r/mercatto-college-st-toronto",
+  "confidence": "high",
+  "note": "College & Elizabeth branch; found as /r/ form, kept as found"
+ },
+ "Piano Piano Restaurant": {
+  "url": "https://www.opentable.ca/r/piano-piano-toronto",
+  "confidence": "high",
+  "note": "Piano Piano Harbord; found as /r/ form, kept as found"
+ },
+ "T.O. Dickens Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Donatello Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Yuugi Izakaya": {
+  "url": "https://www.opentable.ca/r/yuugi-izakaya-toronto",
+  "confidence": "high",
+  "note": "; found as /r/ form, kept as found"
+ },
+ "The Katsu and Salmon": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Tokyo Asakusa Shitamachi Tendon Akimitsu Canada": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Gyugyuya (Downtown Toronto)": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Japango": {
+  "url": null,
+  "confidence": "high",
+  "note": "site mentions OT per reviews but no OT page found"
+ },
+ "Hana Don Japanese Cuisine & Bar": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "YOU DON YA": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "BOM Bibimbap": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "KACHI": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Original Ka Chi": {
+  "url": "https://www.opentable.ca/r/original-ka-chi-kenshington-market-toronto",
+  "confidence": "high",
+  "note": "slug has 'kenshington' typo as on OT; found as /r/ form, kept as found"
+ },
+ "Seoul Gamjatang": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Bapbo Korean Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "BIWON Korean Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Chef Reza Downtown": {
+  "url": null,
+  "confidence": "high",
+  "note": "own reservation system"
+ },
+ "Shamshiri Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Four Four South Village": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Adega Restaurante": {
+  "url": "https://www.opentable.ca/adega-restaurante",
+  "confidence": "high",
+  "note": "plain slug form found on opentable.ca"
+ },
+ "Machida Shoten (College St)": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Konjiki Ramen (Downtown)": {
+  "url": null,
+  "confidence": "high",
+  "note": "own reservation page"
+ },
+ "Tosto": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Korean Grill House Spadina": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "MIA Brunch Bar Downtown": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "烹小鲜 Hao’s Bistro": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "CLAY Restaurant": {
+  "url": "https://www.opentable.ca/r/clay-toronto",
+  "confidence": "high",
+  "note": "Gardiner Museum; found as /r/ form, kept as found"
+ },
+ "Hemispheres Restaurant & Bistro": {
+  "url": "https://www.opentable.ca/r/hemispheres-restaurant-and-bistro",
+  "confidence": "high",
+  "note": "; found as /r/ form, kept as found"
+ },
+ "Wah Too Seafood Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Kyoto House": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Mabu Generation": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Brown Donkatsu - Dundas": {
+  "url": null,
+  "confidence": "high",
+  "note": "AutoReserve"
+ },
+ "VegeDelight Vegetarian Restaurant Toronto 波羅蜜養生素食餐厅": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Dear Saigon": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Ba Ngoai Vietnamese Home Kitchen": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Anh Dao Restaurant": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "Saigon Lotus": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ },
+ "TRE - Viet Heritage Kitchen & Bar": {
+  "url": null,
+  "confidence": "high",
+  "note": "uses Resy"
+ },
+ "Pho Anh Vu Toronto": {
+  "url": null,
+  "confidence": "low",
+  "note": "no OpenTable page found in search"
+ }
+}
