@@ -1,93 +1,9 @@
 {
- "fetched_at": "2026-12-15T19:19:36-05:00",
+ "fetched_at": "2026-12-16T07:09:11-05:00",
  "date": "2026-12-16",
  "party": 8,
  "time": "11:30",
  "by_name": {
-  "Bangkok Garden": {
-   "slug": "bangkok-garden",
-   "opentable_url": "https://www.opentable.ca/bangkok-garden",
-   "status": "ok",
-   "slots": [
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": "11:15",
-     "isAvailable": true
-    },
-    {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:45",
-     "isAvailable": true
-    },
-    {
-     "time": "12:00",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 4
-  },
-  "Adega Restaurante": {
-   "slug": "adega-restaurante",
-   "opentable_url": "https://www.opentable.ca/adega-restaurante",
-   "status": "ok",
-   "slots": [
-    {
-     "time": "11:00",
-     "isAvailable": true
-    },
-    {
-     "time": "11:15",
-     "isAvailable": true
-    },
-    {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "13:45",
-     "isAvailable": true
-    },
-    {
-     "time": "14:00",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 5
-  },
-  "Hemispheres Restaurant & Bistro": {
-   "slug": "hemispheres-restaurant-and-bistro",
-   "opentable_url": "https://www.opentable.ca/hemispheres-restaurant-and-bistro",
-   "status": "ok",
-   "slots": [
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:45",
-     "isAvailable": true
-    },
-    {
-     "time": "12:00",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 3
-  },
   "Koh Lipe Thai Kitchen": {
    "slug": "koh-lipe-thai-downtown-toronto",
    "opentable_url": "https://www.opentable.ca/r/koh-lipe-thai-downtown-toronto",
@@ -172,33 +88,33 @@
    ],
    "slots_available": 3
   },
-  "Som Tum Jinda Kensington": {
-   "slug": "som-tum-jinda-kensington-toronto",
-   "opentable_url": "https://www.opentable.ca/r/som-tum-jinda-kensington-toronto",
+  "Bangkok Garden": {
+   "slug": "bangkok-garden",
+   "opentable_url": "https://www.opentable.ca/r/bangkok-garden",
    "status": "ok",
    "slots": [
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:00",
+     "isAvailable": true
     },
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:15",
+     "isAvailable": true
     },
     {
      "time": "11:30",
      "isAvailable": true
     },
     {
-     "time": "11:45",
+     "time": "13:45",
      "isAvailable": true
     },
     {
-     "time": "12:00",
+     "time": "14:00",
      "isAvailable": true
     }
    ],
-   "slots_available": 3
+   "slots_available": 5
   },
   "Gallery Grill": {
    "slug": "gallery-grill-toronto",
@@ -315,30 +231,37 @@
   "Original Ka Chi": {
    "slug": "original-ka-chi-kenshington-market-toronto",
    "opentable_url": "https://www.opentable.ca/r/original-ka-chi-kenshington-market-toronto",
+   "status": "no_data",
+   "slots": [],
+   "slots_available": 0
+  },
+  "Adega Restaurante": {
+   "slug": "adega-restaurante",
+   "opentable_url": "https://www.opentable.ca/adega-restaurante",
    "status": "ok",
    "slots": [
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:00",
+     "isAvailable": true
     },
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:15",
+     "isAvailable": true
     },
     {
      "time": "11:30",
      "isAvailable": true
     },
     {
-     "time": "11:45",
+     "time": "13:45",
      "isAvailable": true
     },
     {
-     "time": "12:00",
+     "time": "14:00",
      "isAvailable": true
     }
    ],
-   "slots_available": 3
+   "slots_available": 5
   },
   "CLAY Restaurant": {
    "slug": "clay-toronto",
@@ -368,18 +291,18 @@
    ],
    "slots_available": 5
   },
-  "Fran's Restaurant": {
-   "slug": "frans-restaurant-toronto",
-   "opentable_url": "https://www.opentable.ca/r/frans-restaurant-toronto",
+  "Hemispheres Restaurant & Bistro": {
+   "slug": "hemispheres-restaurant-and-bistro",
+   "opentable_url": "https://www.opentable.ca/r/hemispheres-restaurant-and-bistro",
    "status": "ok",
    "slots": [
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:00",
+     "isAvailable": true
     },
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:15",
+     "isAvailable": true
     },
     {
      "time": "11:30",
@@ -394,7 +317,14 @@
      "isAvailable": true
     }
    ],
-   "slots_available": 3
+   "slots_available": 5
+  },
+  "Fran's Restaurant": {
+   "slug": "frans-restaurant-toronto",
+   "opentable_url": "https://www.opentable.ca/r/frans-restaurant-toronto",
+   "status": "no_data",
+   "slots": [],
+   "slots_available": 0
   }
  }
 }
