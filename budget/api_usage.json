@@ -1,0 +1,17 @@
+{
+ "month": "2026-12",
+ "limit": 950,
+ "used": {
+  "lunch": 76,
+  "place_finder": 168,
+  "union_dinner": 62
+ },
+ "log": [
+  {"t": "2026-12-15T00:30:00-05:00", "who": "lunch", "calls": 19, "note": "estimate: data.json in the first commit (possible local run), 19 = max per run"},
+  {"t": "2026-12-15T00:30:44-05:00", "who": "lunch", "calls": 19, "note": "estimate: workflow_dispatch run, 19 = max per run"},
+  {"t": "2026-12-16T00:07:51-05:00", "who": "lunch", "calls": 19, "note": "estimate: scheduled run, 19 = max per run"},
+  {"t": "2026-12-16T15:23:22-05:00", "who": "lunch", "calls": 19, "note": "estimate: duplicate scheduled run (GitHub cron drift), 19 = max per run"},
+  {"t": "2026-12-16T22:05:00-05:00", "who": "place_finder", "calls": 168, "note": "estimate: 14 run folders in place_finder/ from Dec 14-16 x 12 calls"},
+  {"t": "2026-12-16T22:09:00-05:00", "who": "union_dinner", "calls": 62, "note": "estimate: up to 2 fetch.py runs x 31 calls"}
+ ]
+}

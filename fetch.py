@@ -3,7 +3,7 @@
 Standard library only. Reads the key from env GOOGLE_PLACES_API_KEY (never printed).
 Writes docs/data.json and refreshes the plain-text summary block inside docs/index.html.
 """
-import os, sys, json, math, datetime, urllib.request, urllib.error
+import os, sys, json, math, datetime, threading, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
@@ -25,6 +25,48 @@ QUERIES = {"restaurant": 3, "lunch": 3, "Thai restaurant": 2, "Vietnamese restau
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(HERE, "docs")
 
+# Shared Google Places budget (same ledger the laptop's place-finder skill reads through api_budget.py).
+# Google's free allowance is 1,000 Text Search calls a month; all projects together stay under LIMIT.
+# The lunch map has priority: it runs while the month's total is under LIMIT; the others reserve 19 per lunch run left.
+LEDGER = os.path.join(HERE, "budget", "api_usage.json")
+CALLS_FILE = os.path.join(HERE, "budget", ".run_calls")   # this run's real request count, not committed
+LIMIT = 950
+_calls, _calls_lock = [0], threading.Lock()
+
+
+def count_call():
+    with _calls_lock:
+        _calls[0] += 1
+
+
+def read_ledger():
+    month = datetime.datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m")   # Google's quota month
+    try:
+        led = json.load(open(LEDGER, encoding="utf-8"))
+    except (OSError, ValueError):
+        led = None
+    if not led or led.get("month") != month:
+        led = {"month": month, "limit": LIMIT, "used": {"lunch": 0, "place_finder": 0, "union_dinner": 0}, "log": []}
+    return led
+
+
+def ledger_add():
+    """`python3 fetch.py --ledger-add`: add this run's count (CALLS_FILE) to the ledger. Run on top of the latest main."""
+    try:
+        n = int(open(CALLS_FILE).read().strip() or 0)
+    except (OSError, ValueError):
+        n = 0
+    if n <= 0:
+        print(0)
+        return
+    led = read_ledger()
+    led["used"]["lunch"] = led["used"].get("lunch", 0) + n
+    led["log"] = (led["log"] + [{"t": datetime.datetime.now(TZ).isoformat(timespec="seconds"), "who": "lunch", "calls": n}])[-120:]
+    os.makedirs(os.path.dirname(LEDGER), exist_ok=True)
+    with open(LEDGER, "w", encoding="utf-8") as f:
+        f.write(json.dumps(led, indent=1) + "\n")
+    print(n)
+
 # a box a little wider than the 15-minute circle (923 m straight line); the exact walk filter is below
 DLAT = 1100 / 111200
 DLNG = 1100 / (111200 * math.cos(math.radians(ORIGIN[0])))
@@ -40,6 +82,7 @@ def search(key, query, pages):
             body["pageToken"] = token
         req = urllib.request.Request(API, data=json.dumps(body).encode(), method="POST", headers={
             "Content-Type": "application/json", "X-Goog-Api-Key": key, "X-Goog-FieldMask": FIELDS})
+        count_call()
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 d = json.load(r)
@@ -177,6 +220,20 @@ def main():
     date = now.date()
     at = AT[0] * 60 + AT[1]
 
+    # GitHub sometimes fires a scheduled run twice: one Places fetch per Toronto day unless started by hand
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+        try:
+            if json.load(open(os.path.join(DOCS, "data.json"), encoding="utf-8")).get("date") == date.isoformat():
+                print("Already fetched today (%s); skipping the Places calls" % date)
+                return
+        except (OSError, ValueError):
+            pass
+    led = read_ledger()
+    used = sum(led["used"].values())
+    if used >= LIMIT:
+        print("warning: Google free allowance budget used up this month (%d of %d); keeping the old data" % (used, LIMIT))
+        return
+
     with ThreadPoolExecutor(len(QUERIES)) as ex:
         futs = {q: ex.submit(search, key, q, n) for q, n in QUERIES.items()}
     raw, errors = {}, []
@@ -273,4 +330,13 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--ledger-add" in sys.argv:
+        ledger_add()
+        sys.exit()
+    try:
+        main()
+    finally:
+        os.makedirs(os.path.dirname(CALLS_FILE), exist_ok=True)
+        with open(CALLS_FILE, "w") as f:
+            f.write(str(_calls[0]))
+        print("Places API requests this run: %d" % _calls[0])

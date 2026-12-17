@@ -27,25 +27,42 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # full history so the budget push can rebase onto newer commits
 
       - name: Fetch places
+        id: fetch
         if: github.event_name != 'push'
         env:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
         run: python3 fetch.py
 
-      - name: Commit data if it changed
-        if: github.event_name != 'push'
+      # Commits the new data (only if the fetch worked) and always adds this run's real Places request count to
+      # budget/api_usage.json, the shared Google free-allowance ledger the laptop also writes to. The ledger commit
+      # is redone on top of the latest main until the push goes through (the laptop and the Oracle box push too).
+      - name: Commit data and Google budget
+        if: always() && github.event_name != 'push' && steps.fetch.outcome != 'skipped'
+        env:
+          FETCH_OK: ${{ steps.fetch.outcome == 'success' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json docs/summary.txt docs/index.html
-          if git diff --cached --quiet; then
-            echo "No changes"
-          else
-            git commit -m "Refresh lunch data $(TZ=America/Toronto date +%F)"
-            git push
+          if [ "$FETCH_OK" = "true" ]; then
+            git add docs/data.json docs/summary.txt docs/index.html
+            git diff --cached --quiet || git commit -q -m "Refresh lunch data $(TZ=America/Toronto date +%F)"
           fi
+          git checkout -- docs/ 2>/dev/null || true
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main || { git rebase --abort; exit 1; }
+            N=$(python3 fetch.py --ledger-add)
+            made=0
+            git add budget/api_usage.json 2>/dev/null || true
+            if ! git diff --cached --quiet; then git commit -q -m "Places budget: lunch +$N"; made=1; fi
+            if git push -q origin HEAD:main; then echo "Pushed (lunch used $N Places calls)"; exit 0; fi
+            [ "$made" = 1 ] && git reset -q --hard HEAD~1
+            sleep $((i * 5))
+          done
+          echo "Could not push after 5 tries"; exit 1
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
