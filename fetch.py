@@ -220,8 +220,9 @@ def main():
     date = now.date()
     at = AT[0] * 60 + AT[1]
 
-    # GitHub sometimes fires a scheduled run twice: one Places fetch per Toronto day unless started by hand
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":
+    # One Places fetch per Toronto day unless started by hand. GitHub sometimes fires a scheduled run twice, and since
+    # 2026-12-23 the scheduled run is only the backup for the Oracle server's trigger push (event "push").
+    if os.environ.get("GITHUB_EVENT_NAME") in ("schedule", "push"):
         try:
             if json.load(open(os.path.join(DOCS, "data.json"), encoding="utf-8")).get("date") == date.isoformat():
                 print("Already fetched today (%s); skipping the Places calls" % date)

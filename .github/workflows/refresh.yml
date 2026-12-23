@@ -2,13 +2,17 @@ name: Refresh lunch list
 
 on:
   schedule:
-    # 11:30 UTC, Tuesday to Sunday = 6:30 a.m. Toronto in winter (EST), 7:30 a.m. in summer (EDT)
+    # Backup only since 2026-12-23. 11:30 UTC, Tuesday to Sunday = 6:30 a.m. Toronto in winter (EST), 7:30 a.m. in summer (EDT),
+    # but GitHub starts it hours late (11 a.m. to 1 p.m. Toronto all that week). The day's refresh is now asked for by
+    # the Oracle server's lunch job at 7:00 a.m. Toronto (see push below); this run then finds today's data and skips the fetch.
     - cron: "30 11 * * 0,2-6"
   workflow_dispatch:
   # Page edits go live straight away (deploy only, no new Places fetch). Data commits made by this workflow don't trigger it.
+  # The one push that does fetch: trigger/refresh.txt with a commit message starting "Trigger lunch refresh",
+  # pushed by the Oracle server (~/lunch/ot_daily.py, lunch-ot.timer) when the day's data is not there yet.
   push:
     branches: [main]
-    paths: ["docs/index.html", "docs/opentable.json", ".github/workflows/refresh.yml"]
+    paths: ["docs/index.html", "docs/opentable.json", ".github/workflows/refresh.yml", "trigger/**"]
 
 permissions:
   contents: write
@@ -28,11 +32,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main        # the newest main, not the commit that started the run, so a waiting run sees data an earlier run saved
           fetch-depth: 0   # full history so the budget push can rebase onto newer commits
 
       - name: Fetch places
         id: fetch
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' || startsWith(github.event.head_commit.message, 'Trigger lunch refresh')
         env:
           GOOGLE_PLACES_API_KEY: ${{ secrets.GOOGLE_PLACES_API_KEY }}
         run: python3 fetch.py
@@ -41,7 +46,7 @@ jobs:
       # budget/api_usage.json, the shared Google free-allowance ledger the laptop also writes to. The ledger commit
       # is redone on top of the latest main until the push goes through (the laptop and the Oracle box push too).
       - name: Commit data and Google budget
-        if: always() && github.event_name != 'push' && steps.fetch.outcome != 'skipped'
+        if: always() && steps.fetch.outcome != 'skipped'
         env:
           FETCH_OK: ${{ steps.fetch.outcome == 'success' }}
         run: |
