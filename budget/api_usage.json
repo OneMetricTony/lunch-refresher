@@ -2,7 +2,7 @@
  "month": "2026-12",
  "limit": 950,
  "used": {
-  "lunch": 180,
+  "lunch": 199,
   "place_finder": 168,
   "union_dinner": 62
  },
@@ -72,6 +72,11 @@
    "t": "2026-12-23T13:02:05-05:00",
    "who": "lunch",
    "calls": 15
+  },
+  {
+   "t": "2026-12-24T07:00:18-05:00",
+   "who": "lunch",
+   "calls": 19
   }
  ]
 }
