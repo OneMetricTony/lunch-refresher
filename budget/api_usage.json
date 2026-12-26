@@ -3,7 +3,7 @@
  "limit": 950,
  "used": {
   "lunch": 237,
-  "place_finder": 174,
+  "place_finder": 180,
   "union_dinner": 62
  },
  "log": [
@@ -90,6 +90,11 @@
   },
   {
    "t": "2026-12-26T10:48:46-05:00",
+   "who": "place_finder",
+   "calls": 6
+  },
+  {
+   "t": "2026-12-26T11:00:18-05:00",
    "who": "place_finder",
    "calls": 6
   }
