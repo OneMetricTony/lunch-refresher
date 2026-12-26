@@ -1,21 +1,21 @@
 {
- "fetched_at": "2026-12-25T07:05:29-05:00",
- "date": "2026-12-25",
+ "fetched_at": "2026-12-26T07:05:26-05:00",
+ "date": "2026-12-26",
  "party": 8,
  "time": "11:30",
  "by_name": {
-  "LHAO Thai Chinese by Koh Lipe": {
-   "slug": "lhao-toronto",
-   "opentable_url": "https://www.opentable.ca/r/lhao-toronto",
+  "555 Boat Noodles - Thai Mart": {
+   "slug": "555-boat-noodles-toronto",
+   "opentable_url": "https://www.opentable.ca/r/555-boat-noodles-toronto",
    "status": "ok",
    "slots": [
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:00",
+     "isAvailable": true
     },
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:15",
+     "isAvailable": true
     },
     {
      "time": "11:30",
@@ -30,11 +30,11 @@
      "isAvailable": true
     }
    ],
-   "slots_available": 3
+   "slots_available": 5
   },
-  "Gallery Grill": {
-   "slug": "gallery-grill-toronto",
-   "opentable_url": "https://www.opentable.ca/r/gallery-grill-toronto",
+  "Piano Piano Restaurant": {
+   "slug": "piano-piano-toronto",
+   "opentable_url": "https://www.opentable.ca/r/piano-piano-toronto",
    "status": "ok",
    "slots": [
     {
@@ -42,15 +42,15 @@
      "isAvailable": false
     },
     {
-     "time": "11:00",
-     "isAvailable": true
+     "time": null,
+     "isAvailable": false
     },
     {
      "time": "11:30",
      "isAvailable": true
     },
     {
-     "time": "12:15",
+     "time": "12:00",
      "isAvailable": true
     },
     {
@@ -58,7 +58,7 @@
      "isAvailable": true
     }
    ],
-   "slots_available": 4
+   "slots_available": 3
   },
   "Yuugi Izakaya": {
    "slug": "yuugi-izakaya-toronto",
@@ -88,17 +88,17 @@
    ],
    "slots_available": 3
   },
-  "CLAY Restaurant": {
-   "slug": "clay-toronto",
-   "opentable_url": "https://www.opentable.ca/r/clay-toronto",
+  "Original Ka Chi": {
+   "slug": "original-ka-chi-kenshington-market-toronto",
+   "opentable_url": "https://www.opentable.ca/r/original-ka-chi-kenshington-market-toronto",
    "status": "ok",
    "slots": [
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:00",
+     "isAvailable": true
     },
     {
-     "time": "11:00",
+     "time": "11:15",
      "isAvailable": true
     },
     {
@@ -106,15 +106,15 @@
      "isAvailable": true
     },
     {
-     "time": "12:15",
+     "time": "11:45",
      "isAvailable": true
     },
     {
-     "time": "12:30",
+     "time": "12:00",
      "isAvailable": true
     }
    ],
-   "slots_available": 4
+   "slots_available": 5
   },
   "Fran's Restaurant": {
    "slug": "frans-restaurant-toronto",
