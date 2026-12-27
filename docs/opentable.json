@@ -1,37 +1,9 @@
 {
- "fetched_at": "2026-12-26T07:05:26-05:00",
- "date": "2026-12-26",
+ "fetched_at": "2026-12-27T07:04:46-05:00",
+ "date": "2026-12-27",
  "party": 8,
  "time": "11:30",
  "by_name": {
-  "555 Boat Noodles - Thai Mart": {
-   "slug": "555-boat-noodles-toronto",
-   "opentable_url": "https://www.opentable.ca/r/555-boat-noodles-toronto",
-   "status": "ok",
-   "slots": [
-    {
-     "time": "11:00",
-     "isAvailable": true
-    },
-    {
-     "time": "11:15",
-     "isAvailable": true
-    },
-    {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:45",
-     "isAvailable": true
-    },
-    {
-     "time": "12:00",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 5
-  },
   "Piano Piano Restaurant": {
    "slug": "piano-piano-toronto",
    "opentable_url": "https://www.opentable.ca/r/piano-piano-toronto",
@@ -88,33 +60,33 @@
    ],
    "slots_available": 3
   },
-  "Original Ka Chi": {
-   "slug": "original-ka-chi-kenshington-market-toronto",
-   "opentable_url": "https://www.opentable.ca/r/original-ka-chi-kenshington-market-toronto",
+  "CLAY Restaurant": {
+   "slug": "clay-toronto",
+   "opentable_url": "https://www.opentable.ca/r/clay-toronto",
    "status": "ok",
    "slots": [
     {
-     "time": "11:00",
-     "isAvailable": true
+     "time": null,
+     "isAvailable": false
     },
     {
-     "time": "11:15",
-     "isAvailable": true
+     "time": null,
+     "isAvailable": false
     },
     {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:45",
-     "isAvailable": true
+     "time": null,
+     "isAvailable": false
     },
     {
      "time": "12:00",
      "isAvailable": true
+    },
+    {
+     "time": "12:15",
+     "isAvailable": true
     }
    ],
-   "slots_available": 5
+   "slots_available": 2
   },
   "Fran's Restaurant": {
    "slug": "frans-restaurant-toronto",
