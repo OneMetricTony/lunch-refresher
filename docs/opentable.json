@@ -1,9 +1,205 @@
 {
- "fetched_at": "2026-12-27T07:04:46-05:00",
- "date": "2026-12-27",
+ "fetched_at": "2026-12-29T07:10:19-05:00",
+ "date": "2026-12-29",
  "party": 8,
  "time": "11:30",
  "by_name": {
+  "LHAO Thai Chinese by Koh Lipe": {
+   "slug": "lhao-toronto",
+   "opentable_url": "https://www.opentable.ca/r/lhao-toronto",
+   "status": "ok",
+   "slots": [
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
+    },
+    {
+     "time": "12:00",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 3
+  },
+  "Koh Lipe Thai Kitchen": {
+   "slug": "koh-lipe-thai-downtown-toronto",
+   "opentable_url": "https://www.opentable.ca/r/koh-lipe-thai-downtown-toronto",
+   "status": "ok",
+   "slots": [
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
+    },
+    {
+     "time": "12:00",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 3
+  },
+  "555 Boat Noodles - Thai Mart": {
+   "slug": "555-boat-noodles-toronto",
+   "opentable_url": "https://www.opentable.ca/r/555-boat-noodles-toronto",
+   "status": "ok",
+   "slots": [
+    {
+     "time": "11:00",
+     "isAvailable": true
+    },
+    {
+     "time": "11:15",
+     "isAvailable": true
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
+    },
+    {
+     "time": "12:00",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 5
+  },
+  "Bangkok Garden": {
+   "slug": "bangkok-garden",
+   "opentable_url": "https://www.opentable.ca/r/bangkok-garden",
+   "status": "ok",
+   "slots": [
+    {
+     "time": "11:00",
+     "isAvailable": true
+    },
+    {
+     "time": "11:15",
+     "isAvailable": true
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
+    },
+    {
+     "time": "12:00",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 5
+  },
+  "Som Tum Jinda Kensington": {
+   "slug": "som-tum-jinda-kensington-toronto",
+   "opentable_url": "https://www.opentable.ca/r/som-tum-jinda-kensington-toronto",
+   "status": "ok",
+   "slots": [
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
+    },
+    {
+     "time": "12:00",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 3
+  },
+  "Gallery Grill": {
+   "slug": "gallery-grill-toronto",
+   "opentable_url": "https://www.opentable.ca/r/gallery-grill-toronto",
+   "status": "ok",
+   "slots": [
+    {
+     "time": "11:00",
+     "isAvailable": true
+    },
+    {
+     "time": "11:15",
+     "isAvailable": true
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
+    },
+    {
+     "time": "12:15",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 5
+  },
+  "Mercatto": {
+   "slug": "mercatto-college-st-toronto",
+   "opentable_url": "https://www.opentable.ca/r/mercatto-college-st-toronto",
+   "status": "ok",
+   "slots": [
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
+    },
+    {
+     "time": "12:00",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 3
+  },
   "Piano Piano Restaurant": {
    "slug": "piano-piano-toronto",
    "opentable_url": "https://www.opentable.ca/r/piano-piano-toronto",
@@ -22,11 +218,11 @@
      "isAvailable": true
     },
     {
-     "time": "12:00",
+     "time": "11:45",
      "isAvailable": true
     },
     {
-     "time": "12:30",
+     "time": "12:00",
      "isAvailable": true
     }
    ],
@@ -60,33 +256,33 @@
    ],
    "slots_available": 3
   },
-  "CLAY Restaurant": {
-   "slug": "clay-toronto",
-   "opentable_url": "https://www.opentable.ca/r/clay-toronto",
+  "Adega Restaurante": {
+   "slug": "adega-restaurante",
+   "opentable_url": "https://www.opentable.ca/adega-restaurante",
    "status": "ok",
    "slots": [
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:00",
+     "isAvailable": true
     },
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:15",
+     "isAvailable": true
     },
     {
-     "time": null,
-     "isAvailable": false
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "11:45",
+     "isAvailable": true
     },
     {
      "time": "12:00",
      "isAvailable": true
-    },
-    {
-     "time": "12:15",
-     "isAvailable": true
     }
    ],
-   "slots_available": 2
+   "slots_available": 5
   },
   "Fran's Restaurant": {
    "slug": "frans-restaurant-toronto",
