@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-29T07:00:20-05:00",
- "date": "2026-12-29",
- "weekday": "Tuesday",
+ "generated_at": "2026-12-30T07:00:17-05:00",
+ "date": "2026-12-30",
+ "weekday": "Wednesday",
  "origin": {
   "name": "U of T Medical Sciences Building (1 King's College Circle)",
   "lat": 43.6606,
@@ -32,11 +32,11 @@
   "dim sum"
  ],
  "stats": {
-  "seen": 301,
-  "far": 143,
-  "closed": 45,
-  "no_hours": 0,
-  "price": 42
+  "seen": 299,
+  "far": 144,
+  "closed": 38,
+  "no_hours": 1,
+  "price": 45
  },
  "count": 71,
  "places": [
@@ -63,7 +63,7 @@
    "lat": 43.655755,
    "lng": -79.39353059999999,
    "found_by": "Thai restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at LHAO Thai Chinese by Koh Lipe, about a 9-minute walk. See you there! https://maps.google.com/?cid=9938965643783032036"
+   "msg": "Hi team, our lab lunch is at 11:30 today at LHAO Thai Chinese by Koh Lipe. Come hungry! https://maps.google.com/?cid=9938965643783032036"
   },
   {
    "name": "Koh Lipe Thai Kitchen",
@@ -80,7 +80,7 @@
    "price_level": "$",
    "no_price": false,
    "rating": 4.4,
-   "reviews": 3548,
+   "reviews": 3550,
    "phone": "(416) 599-9988",
    "website": "https://kohlipe.ca/",
    "maps": "https://maps.google.com/?cid=1449236093406724528&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -88,32 +88,7 @@
    "lat": 43.655830699999996,
    "lng": -79.39343029999999,
    "found_by": "Thai restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Koh Lipe Thai Kitchen. Come hungry! https://maps.google.com/?cid=1449236093406724528"
-  },
-  {
-   "name": "555 Boat Noodles - Thai Mart",
-   "cuisine": "Thai",
-   "cuisine_full": "Thai restaurant",
-   "thai": true,
-   "address": "2 Grosvenor St, Toronto, ON M4Y 1A8",
-   "walk_min": 13,
-   "metres": 804,
-   "hours": "11:30 a.m. to 10 p.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$",
-   "no_price": false,
-   "rating": 4.4,
-   "reviews": 520,
-   "phone": "(416) 415-4467",
-   "website": "https://555noodles.com/",
-   "maps": "https://maps.google.com/?cid=4065651278700781074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": false,
-   "lat": 43.663042499999996,
-   "lng": -79.384199,
-   "found_by": "Thai restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at 555 Boat Noodles - Thai Mart. Hope to see you there! https://maps.google.com/?cid=4065651278700781074"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Koh Lipe Thai Kitchen. Hope to see you there! https://maps.google.com/?cid=1449236093406724528"
   },
   {
    "name": "Sukhumvit Thai Bistro",
@@ -130,7 +105,7 @@
    "price_level": "$",
    "no_price": false,
    "rating": 5,
-   "reviews": 21,
+   "reviews": 29,
    "phone": "(647) 545-5689",
    "website": "http://sukhumvit.ca/",
    "maps": "https://maps.google.com/?cid=18309985354276505067&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -138,7 +113,32 @@
    "lat": 43.6637821,
    "lng": -79.3842864,
    "found_by": "Thai restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Sukhumvit Thai Bistro. Hope to see you there! https://maps.google.com/?cid=18309985354276505067"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Sukhumvit Thai Bistro. Looking forward to catching up! https://maps.google.com/?cid=18309985354276505067"
+  },
+  {
+   "name": "555 Boat Noodles - Thai Mart",
+   "cuisine": "Thai",
+   "cuisine_full": "Thai restaurant",
+   "thai": true,
+   "address": "2 Grosvenor St, Toronto, ON M4Y 1A8",
+   "walk_min": 13,
+   "metres": 804,
+   "hours": "11:30 a.m. to 10 p.m.",
+   "price": "$20–30",
+   "price_lo": 20.0,
+   "price_hi": 30.0,
+   "price_level": "$",
+   "no_price": false,
+   "rating": 4.4,
+   "reviews": 521,
+   "phone": "(416) 415-4467",
+   "website": "https://555noodles.com/",
+   "maps": "https://maps.google.com/?cid=4065651278700781074&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": false,
+   "lat": 43.663042499999996,
+   "lng": -79.384199,
+   "found_by": "Thai restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at 555 Boat Noodles - Thai Mart. Looking forward to catching up! https://maps.google.com/?cid=4065651278700781074"
   },
   {
    "name": "Hi Hoi Tod Thai Street Food",
@@ -155,7 +155,7 @@
    "price_level": "$",
    "no_price": false,
    "rating": 4.3,
-   "reviews": 165,
+   "reviews": 167,
    "phone": "(416) 768-2798",
    "website": "https://salmonrestaurant.com/hi-hoi-tod",
    "maps": "https://maps.google.com/?cid=3004779212993139778&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -163,7 +163,7 @@
    "lat": 43.6631366,
    "lng": -79.3839917,
    "found_by": "Thai restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Hi Hoi Tod Thai Street Food, about a 13-minute walk. See you there! https://maps.google.com/?cid=3004779212993139778"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Hi Hoi Tod Thai Street Food. Come hungry! https://maps.google.com/?cid=3004779212993139778"
   },
   {
    "name": "Kee Mao Thai Kitchen",
@@ -188,7 +188,7 @@
    "lat": 43.6631131,
    "lng": -79.3841056,
    "found_by": "Thai restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Kee Mao Thai Kitchen, about a 13-minute walk. See you there! https://maps.google.com/?cid=4279313353696488234"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Kee Mao Thai Kitchen. Come hungry! https://maps.google.com/?cid=4279313353696488234"
   },
   {
    "name": "Evergreen Thai Kitchen and Bar",
@@ -213,7 +213,7 @@
    "lat": 43.6550417,
    "lng": -79.38634809999999,
    "found_by": "lunch",
-   "msg": "Hi all, lab lunch today is at 11:30 at Evergreen Thai Kitchen and Bar, about a 14-minute walk. See you there! https://maps.google.com/?cid=14059404165852299230"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Evergreen Thai Kitchen and Bar. Come hungry! https://maps.google.com/?cid=14059404165852299230"
   },
   {
    "name": "Bangkok Garden",
@@ -238,7 +238,7 @@
    "lat": 43.6577703,
    "lng": -79.3827963,
    "found_by": "lunch",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Bangkok Garden. It'll be great to see you all! https://maps.google.com/?cid=15520431483707468901"
+   "msg": "Hi all, lab lunch today is at 11:30 at Bangkok Garden, about a 15-minute walk. See you there! https://maps.google.com/?cid=15520431483707468901"
   },
   {
    "name": "Som Tum Jinda Kensington",
@@ -263,7 +263,7 @@
    "lat": 43.6574536,
    "lng": -79.4043148,
    "found_by": "Thai restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Som Tum Jinda Kensington. It'll be great to see you all! https://maps.google.com/?cid=6126613450006914978"
+   "msg": "Hi all, lab lunch today is at 11:30 at Som Tum Jinda Kensington, about a 15-minute walk. See you there! https://maps.google.com/?cid=6126613450006914978"
   },
   {
    "name": "Teow Tem Toh",
@@ -280,7 +280,7 @@
    "price_level": "$",
    "no_price": false,
    "rating": 4.8,
-   "reviews": 136,
+   "reviews": 139,
    "phone": "(416) 977-0237",
    "website": "https://teowtemtoh.ca/",
    "maps": "https://maps.google.com/?cid=7348105372757715590&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -288,7 +288,7 @@
    "lat": 43.6546643,
    "lng": -79.4019505,
    "found_by": "Thai restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Teow Tem Toh. Hope to see you there! https://maps.google.com/?cid=7348105372757715590"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Teow Tem Toh. Looking forward to catching up! https://maps.google.com/?cid=7348105372757715590"
   },
   {
    "name": "Evviva Breakfast and Lunch",
@@ -305,7 +305,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.7,
-   "reviews": 2620,
+   "reviews": 2622,
    "phone": "(416) 206-7777",
    "website": "http://www.evviva.ca/",
    "maps": "https://maps.google.com/?cid=4749927137404294682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -313,7 +313,32 @@
    "lat": 43.6645882,
    "lng": -79.3876216,
    "found_by": "lunch",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Evviva Breakfast and Lunch. Looking forward to catching up! https://maps.google.com/?cid=4749927137404294682"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Evviva Breakfast and Lunch. It'll be great to see you all! https://maps.google.com/?cid=4749927137404294682"
+  },
+  {
+   "name": "Nina's Brunch Restaurant",
+   "cuisine": "Brunch",
+   "cuisine_full": "Brunch restaurant",
+   "thai": false,
+   "address": "238 Augusta Ave, Toronto, ON M5T 2L7",
+   "walk_min": 15,
+   "metres": 928,
+   "hours": "7:30 a.m. to 2:30 p.m.",
+   "price": "$20–30",
+   "price_lo": 20.0,
+   "price_hi": 30.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.7,
+   "reviews": 679,
+   "phone": "(647) 766-6866",
+   "website": "",
+   "maps": "https://maps.google.com/?cid=8817314985636253210&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.6554016,
+   "lng": -79.4026177,
+   "found_by": "restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Nina's Brunch Restaurant. Come hungry! https://maps.google.com/?cid=8817314985636253210"
   },
   {
    "name": "Hong Shing Restaurant",
@@ -329,8 +354,8 @@
    "price_hi": 30.0,
    "price_level": "$$",
    "no_price": false,
-   "rating": 4,
-   "reviews": 2929,
+   "rating": 4.1,
+   "reviews": 2930,
    "phone": "(416) 977-3338",
    "website": "http://www.hongshing.com/",
    "maps": "https://maps.google.com/?cid=16762663480510977977&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -338,32 +363,7 @@
    "lat": 43.654927,
    "lng": -79.3868933,
    "found_by": "Chinese restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Hong Shing Restaurant. Come hungry! https://maps.google.com/?cid=16762663480510977977"
-  },
-  {
-   "name": "House Of Gourmet",
-   "cuisine": "Cantonese",
-   "cuisine_full": "Cantonese restaurant",
-   "thai": false,
-   "address": "484 Dundas St W, Toronto, ON M5T 1G9",
-   "walk_min": 14,
-   "metres": 868,
-   "hours": "10 a.m. to 1 a.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4,
-   "reviews": 3443,
-   "phone": "(416) 640-0103",
-   "website": "http://www.houseofgourmet.ca/",
-   "maps": "https://maps.google.com/?cid=9610377212151363735&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.653244799999996,
-   "lng": -79.39720919999999,
-   "found_by": "Chinese restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at House Of Gourmet. Come hungry! https://maps.google.com/?cid=9610377212151363735"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Hong Shing Restaurant. Hope to see you there! https://maps.google.com/?cid=16762663480510977977"
   },
   {
    "name": "Bread and Bowl",
@@ -388,7 +388,7 @@
    "lat": 43.6562597,
    "lng": -79.3906909,
    "found_by": "restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Bread and Bowl, about a 9-minute walk. See you there! https://maps.google.com/?cid=8348929010740889126"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Bread and Bowl. Come hungry! https://maps.google.com/?cid=8348929010740889126"
   },
   {
    "name": "Nando's PERi-PERi",
@@ -405,7 +405,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.3,
-   "reviews": 4907,
+   "reviews": 4908,
    "phone": "(416) 925-8888",
    "website": "https://www.nandos.ca/restaurants/bay-street?utm_source=google&utm_medium=organic&utm_campaign=local&utm_content=bay_street",
    "maps": "https://maps.google.com/?cid=7924077033400178240&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -413,7 +413,7 @@
    "lat": 43.6619532,
    "lng": -79.3865411,
    "found_by": "restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Nando's PERi-PERi. Looking forward to catching up! https://maps.google.com/?cid=7924077033400178240"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Nando's PERi-PERi. It'll be great to see you all! https://maps.google.com/?cid=7924077033400178240"
   },
   {
    "name": "LALA Spicy Lab Downtown 辣辣冒菜",
@@ -438,7 +438,7 @@
    "lat": 43.6588413,
    "lng": -79.394261,
    "found_by": "Chinese restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at LALA Spicy Lab Downtown 辣辣冒菜. Come hungry! https://maps.google.com/?cid=14028663894304615499"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at LALA Spicy Lab Downtown 辣辣冒菜. Hope to see you there! https://maps.google.com/?cid=14028663894304615499"
   },
   {
    "name": "Deer Garden Signatures Toronto",
@@ -463,7 +463,7 @@
    "lat": 43.6602843,
    "lng": -79.3858254,
    "found_by": "Chinese restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Deer Garden Signatures Toronto. It'll be great to see you all! https://maps.google.com/?cid=1427416445501805246"
+   "msg": "Hi all, lab lunch today is at 11:30 at Deer Garden Signatures Toronto, about a 10-minute walk. See you there! https://maps.google.com/?cid=1427416445501805246"
   },
   {
    "name": "Mother's Dumplings",
@@ -487,8 +487,8 @@
    "reservable": true,
    "lat": 43.657116699999996,
    "lng": -79.3994361,
-   "found_by": "dim sum",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Mother's Dumplings. It'll be great to see you all! https://maps.google.com/?cid=1024079769725350386"
+   "found_by": "Chinese restaurant",
+   "msg": "Hi all, lab lunch today is at 11:30 at Mother's Dumplings, about a 10-minute walk. See you there! https://maps.google.com/?cid=1024079769725350386"
   },
   {
    "name": "New Sky Restaurant",
@@ -513,7 +513,7 @@
    "lat": 43.6570356,
    "lng": -79.4002786,
    "found_by": "restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at New Sky Restaurant, about a 11-minute walk. See you there! https://maps.google.com/?cid=13045769496826946627"
+   "msg": "Hi team, our lab lunch is at 11:30 today at New Sky Restaurant. Come hungry! https://maps.google.com/?cid=13045769496826946627"
   },
   {
    "name": "Grandma Kitchen",
@@ -530,7 +530,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.7,
-   "reviews": 1212,
+   "reviews": 1213,
    "phone": "(416) 918-5866",
    "website": "https://grandmakitchens.ca/",
    "maps": "https://maps.google.com/?cid=6635351638556751282&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -538,32 +538,7 @@
    "lat": 43.6562589,
    "lng": -79.3996568,
    "found_by": "Chinese restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Grandma Kitchen. Come hungry! https://maps.google.com/?cid=6635351638556751282"
-  },
-  {
-   "name": "Asian Legend",
-   "cuisine": "Chinese",
-   "cuisine_full": "Chinese restaurant",
-   "thai": false,
-   "address": "418 Dundas St W, Toronto, ON M5T 1G2",
-   "walk_min": 13,
-   "metres": 782,
-   "hours": "11 a.m. to 9:30 p.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4,
-   "reviews": 1063,
-   "phone": "(416) 977-3909",
-   "website": "http://www.asianlegend.ca/",
-   "maps": "https://maps.google.com/?cid=1159473246609644340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.6536569,
-   "lng": -79.3951222,
-   "found_by": "Chinese restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Asian Legend. Come hungry! https://maps.google.com/?cid=1159473246609644340"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Grandma Kitchen. Hope to see you there! https://maps.google.com/?cid=6635351638556751282"
   },
   {
    "name": "Cheng Du Street Food",
@@ -580,7 +555,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.8,
-   "reviews": 2778,
+   "reviews": 2777,
    "phone": "(416) 596-8800",
    "website": "https://www.chengdustreetfood.ca/",
    "maps": "https://maps.google.com/?cid=6222877445282483243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -588,7 +563,32 @@
    "lat": 43.653499599999996,
    "lng": -79.3948309,
    "found_by": "Chinese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Cheng Du Street Food. Looking forward to catching up! https://maps.google.com/?cid=6222877445282483243"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Cheng Du Street Food. It'll be great to see you all! https://maps.google.com/?cid=6222877445282483243"
+  },
+  {
+   "name": "Asian Legend",
+   "cuisine": "Chinese",
+   "cuisine_full": "Chinese restaurant",
+   "thai": false,
+   "address": "418 Dundas St W, Toronto, ON M5T 1G2",
+   "walk_min": 13,
+   "metres": 782,
+   "hours": "11 a.m. to 9:30 p.m.",
+   "price": "$20–60",
+   "price_lo": 20.0,
+   "price_hi": 60.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4,
+   "reviews": 1064,
+   "phone": "(416) 977-3909",
+   "website": "http://www.asianlegend.ca/",
+   "maps": "https://maps.google.com/?cid=1159473246609644340&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.6536569,
+   "lng": -79.3951222,
+   "found_by": "Chinese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Asian Legend. Hope to see you there! https://maps.google.com/?cid=1159473246609644340"
   },
   {
    "name": "J & C RESTAURANT 聚味轩",
@@ -613,57 +613,7 @@
    "lat": 43.6536464,
    "lng": -79.3986982,
    "found_by": "Chinese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at J & C RESTAURANT 聚味轩. Looking forward to catching up! https://maps.google.com/?cid=2749756504563109802"
-  },
-  {
-   "name": "Swatow Restaurant",
-   "cuisine": "Chinese",
-   "cuisine_full": "Chinese restaurant",
-   "thai": false,
-   "address": "309 Spadina Ave., Toronto, ON M5T 1H1",
-   "walk_min": 14,
-   "metres": 835,
-   "hours": "11 a.m. to 10:30 p.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4.2,
-   "reviews": 3196,
-   "phone": "(416) 977-0601",
-   "website": "https://www.swatowrestauranttoronto.com/",
-   "maps": "https://maps.google.com/?cid=15617024215381151925&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": false,
-   "lat": 43.653836,
-   "lng": -79.3981091,
-   "found_by": "Chinese restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Swatow Restaurant. Hope to see you there! https://maps.google.com/?cid=15617024215381151925"
-  },
-  {
-   "name": "Good Brother",
-   "cuisine": "Chinese",
-   "cuisine_full": "Chinese restaurant",
-   "thai": false,
-   "address": "472 Dundas St W, Toronto, ON M5T 1G9",
-   "walk_min": 14,
-   "metres": 851,
-   "hours": "11 a.m. to 2 a.m.",
-   "price": "$20–50",
-   "price_lo": 20.0,
-   "price_hi": 50.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4,
-   "reviews": 755,
-   "phone": "(416) 971-8885",
-   "website": "",
-   "maps": "https://maps.google.com/?cid=95843586397629099&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.6533194,
-   "lng": -79.3968472,
-   "found_by": "Chinese restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Good Brother. It'll be great to see you all! https://maps.google.com/?cid=95843586397629099"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at J & C RESTAURANT 聚味轩. It'll be great to see you all! https://maps.google.com/?cid=2749756504563109802"
   },
   {
    "name": "Yueh Tung Restaurant",
@@ -673,14 +623,14 @@
    "address": "126 Elizabeth St, Toronto, ON M5G 1P5",
    "walk_min": 15,
    "metres": 905,
-   "hours": "11:30 a.m. to 4 p.m.",
+   "hours": "11:30 a.m. to 9 p.m.",
    "price": "$20–30",
    "price_lo": 20.0,
    "price_hi": 30.0,
    "price_level": "$$",
    "no_price": false,
    "rating": 4.3,
-   "reviews": 2401,
+   "reviews": 2402,
    "phone": "(416) 977-0933",
    "website": "https://yuehtung.com/",
    "maps": "https://maps.google.com/?cid=9382328814389300920&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -688,7 +638,7 @@
    "lat": 43.655137499999995,
    "lng": -79.3852591,
    "found_by": "restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Yueh Tung Restaurant. Looking forward to catching up! https://maps.google.com/?cid=9382328814389300920"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Yueh Tung Restaurant. It'll be great to see you all! https://maps.google.com/?cid=9382328814389300920"
   },
   {
    "name": "Rol San Restaurant",
@@ -705,7 +655,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4,
-   "reviews": 4792,
+   "reviews": 4793,
    "phone": "(416) 977-1128",
    "website": "https://rolsanrestaurant.shop/",
    "maps": "https://maps.google.com/?cid=3187647374273283275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -713,7 +663,7 @@
    "lat": 43.6554704,
    "lng": -79.3994153,
    "found_by": "dim sum",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Rol San Restaurant. Come hungry! https://maps.google.com/?cid=3187647374273283275"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Rol San Restaurant. Hope to see you there! https://maps.google.com/?cid=3187647374273283275"
   },
   {
    "name": "Dim Sum King Seafood Restaurant",
@@ -730,15 +680,15 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.1,
-   "reviews": 4090,
+   "reviews": 4092,
    "phone": "(416) 551-3366",
    "website": "https://dimsumkingtoronto.com/?utm_source=google&utm_medium=maps&utm_campaign=website",
    "maps": "https://maps.google.com/?cid=6180144109607702005&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "reservable": true,
    "lat": 43.6533175,
    "lng": -79.3954437,
-   "found_by": "dim sum",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Dim Sum King Seafood Restaurant. Hope to see you there! https://maps.google.com/?cid=6180144109607702005"
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Dim Sum King Seafood Restaurant. Looking forward to catching up! https://maps.google.com/?cid=6180144109607702005"
   },
   {
    "name": "New Treasure Restaurant",
@@ -763,7 +713,7 @@
    "lat": 43.655526599999995,
    "lng": -79.3854848,
    "found_by": "restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at New Treasure Restaurant. Come hungry! https://maps.google.com/?cid=9514330458946218473"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at New Treasure Restaurant. Hope to see you there! https://maps.google.com/?cid=9514330458946218473"
   },
   {
    "name": "Fran's Restaurant",
@@ -788,7 +738,32 @@
    "lat": 43.6614536,
    "lng": -79.3840553,
    "found_by": "restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Fran's Restaurant. Hope to see you there! https://maps.google.com/?cid=7036570544090730430"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Fran's Restaurant. Looking forward to catching up! https://maps.google.com/?cid=7036570544090730430"
+  },
+  {
+   "name": "Dumpling House Restaurant",
+   "cuisine": "Dumpling",
+   "cuisine_full": "Dumpling restaurant",
+   "thai": false,
+   "address": "328 Spadina Ave., Toronto, ON M5T 2E7",
+   "walk_min": 14,
+   "metres": 859,
+   "hours": "11 a.m. to 10 p.m.",
+   "price": "$20–30",
+   "price_lo": 20.0,
+   "price_hi": 30.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.1,
+   "reviews": 2813,
+   "phone": "(416) 596-8898",
+   "website": "http://dumplinghouse.restaurantwebexpert.com/",
+   "maps": "https://maps.google.com/?cid=15231182364034412990&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": false,
+   "lat": 43.6538027,
+   "lng": -79.3986812,
+   "found_by": "restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Dumpling House Restaurant. Looking forward to catching up! https://maps.google.com/?cid=15231182364034412990"
   },
   {
    "name": "Gallery Grill",
@@ -812,33 +787,8 @@
    "reservable": true,
    "lat": 43.663928999999996,
    "lng": -79.39404700000001,
-   "found_by": "restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Gallery Grill, about a 6-minute walk. See you there! https://maps.google.com/?cid=1134758006103833089"
-  },
-  {
-   "name": "Petra Ave Market",
-   "cuisine": "Grocery store",
-   "cuisine_full": "Grocery store",
-   "thai": false,
-   "address": "150 Dundas St W Unit: 102, Toronto, ON M5G 1C6",
-   "walk_min": 14,
-   "metres": 868,
-   "hours": "8 a.m. to 9 p.m.",
-   "price": "",
-   "price_lo": null,
-   "price_hi": null,
-   "price_level": "",
-   "no_price": true,
-   "rating": 4.8,
-   "reviews": 323,
-   "phone": "(437) 880-9154",
-   "website": "https://petraavemarket.com/",
-   "maps": "https://maps.google.com/?cid=872782573668247023&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": null,
-   "lat": 43.655543099999996,
-   "lng": -79.3853875,
-   "found_by": "Middle Eastern restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Petra Ave Market, about a 14-minute walk. See you there! https://maps.google.com/?cid=872782573668247023"
+   "found_by": "lunch",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Gallery Grill. Come hungry! https://maps.google.com/?cid=1134758006103833089"
   },
   {
    "name": "Magical Taste of China",
@@ -863,7 +813,7 @@
    "lat": 43.653295,
    "lng": -79.3969086,
    "found_by": "Chinese restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Magical Taste of China. It'll be great to see you all! https://maps.google.com/?cid=4268422680938928490"
+   "msg": "Hi all, lab lunch today is at 11:30 at Magical Taste of China, about a 14-minute walk. See you there! https://maps.google.com/?cid=4268422680938928490"
   },
   {
    "name": "The Host Fine Indian Cuisine (Toronto)",
@@ -888,7 +838,7 @@
    "lat": 43.656706299999996,
    "lng": -79.3861747,
    "found_by": "lunch",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at The Host Fine Indian Cuisine (Toronto). Hope to see you there! https://maps.google.com/?cid=9766228420421931134"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at The Host Fine Indian Cuisine (Toronto). Looking forward to catching up! https://maps.google.com/?cid=9766228420421931134"
   },
   {
    "name": "Matagali Restaurant",
@@ -913,7 +863,7 @@
    "lat": 43.657014,
    "lng": -79.3848721,
    "found_by": "restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Matagali Restaurant. Hope to see you there! https://maps.google.com/?cid=14691800496213293619"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Matagali Restaurant. Looking forward to catching up! https://maps.google.com/?cid=14691800496213293619"
   },
   {
    "name": "Mercatto",
@@ -930,7 +880,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.2,
-   "reviews": 895,
+   "reviews": 896,
    "phone": "(416) 595-5625",
    "website": "https://mercatto.ca/menu/college-menu",
    "maps": "https://maps.google.com/?cid=18134456665083877724&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -938,7 +888,57 @@
    "lat": 43.6601369,
    "lng": -79.3876402,
    "found_by": "restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Mercatto. It'll be great to see you all! https://maps.google.com/?cid=18134456665083877724"
+   "msg": "Hi all, lab lunch today is at 11:30 at Mercatto, about a 8-minute walk. See you there! https://maps.google.com/?cid=18134456665083877724"
+  },
+  {
+   "name": "Valens Restaurant Inc",
+   "cuisine": "Italian",
+   "cuisine_full": "Italian restaurant",
+   "thai": false,
+   "address": "19 Baldwin St, Toronto, ON M5T 1L1",
+   "walk_min": 8,
+   "metres": 513,
+   "hours": "11 a.m. to 10 p.m.",
+   "price": "$30–40",
+   "price_lo": 30.0,
+   "price_hi": 40.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.3,
+   "reviews": 730,
+   "phone": "(416) 340-0303",
+   "website": "https://valens.ca/",
+   "maps": "https://maps.google.com/?cid=9981655529609967843&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.6560132,
+   "lng": -79.3929184,
+   "found_by": "Italian restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Valens Restaurant Inc. Come hungry! https://maps.google.com/?cid=9981655529609967843"
+  },
+  {
+   "name": "Casa Donato - Italian Restaurant",
+   "cuisine": "Italian",
+   "cuisine_full": "Italian restaurant",
+   "thai": false,
+   "address": "660 Spadina Ave. Main Entrance, Toronto, ON M5S 2H7",
+   "walk_min": 13,
+   "metres": 791,
+   "hours": "11:30 a.m. to 2:30 p.m., 5 p.m. to 10 p.m.",
+   "price": "$30–40",
+   "price_lo": 30.0,
+   "price_hi": 40.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 5,
+   "reviews": 15,
+   "phone": "(416) 477-3331",
+   "website": "https://casadonato.ca/",
+   "maps": "https://maps.google.com/?cid=2420332153480644966&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.6634824,
+   "lng": -79.4025954,
+   "found_by": "restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at Casa Donato - Italian Restaurant. Come hungry! https://maps.google.com/?cid=2420332153480644966"
   },
   {
    "name": "Piano Piano Restaurant",
@@ -955,7 +955,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.3,
-   "reviews": 3175,
+   "reviews": 3176,
    "phone": "(365) 387-9240",
    "website": "http://www.pianopianotherestaurant.com/",
    "maps": "https://maps.google.com/?cid=846489020398427433&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -963,7 +963,7 @@
    "lat": 43.6629906,
    "lng": -79.4028932,
    "found_by": "restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Piano Piano Restaurant. Come hungry! https://maps.google.com/?cid=846489020398427433"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Piano Piano Restaurant. Hope to see you there! https://maps.google.com/?cid=846489020398427433"
   },
   {
    "name": "T.O. Dickens Restaurant",
@@ -980,7 +980,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.5,
-   "reviews": 430,
+   "reviews": 434,
    "phone": "(416) 960-3333",
    "website": "http://todickens.com/",
    "maps": "https://maps.google.com/?cid=875073932885503098&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -988,7 +988,7 @@
    "lat": 43.6567651,
    "lng": -79.40311919999999,
    "found_by": "restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at T.O. Dickens Restaurant. Looking forward to catching up! https://maps.google.com/?cid=875073932885503098"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at T.O. Dickens Restaurant. It'll be great to see you all! https://maps.google.com/?cid=875073932885503098"
   },
   {
    "name": "Donatello Restaurant",
@@ -1013,7 +1013,7 @@
    "lat": 43.6573753,
    "lng": -79.383461,
    "found_by": "restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Donatello Restaurant. Hope to see you there! https://maps.google.com/?cid=3895320006894906536"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Donatello Restaurant. Looking forward to catching up! https://maps.google.com/?cid=3895320006894906536"
   },
   {
    "name": "Yuugi Izakaya",
@@ -1038,7 +1038,7 @@
    "lat": 43.6557877,
    "lng": -79.3938575,
    "found_by": "Japanese restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Yuugi Izakaya. Hope to see you there! https://maps.google.com/?cid=1437511008178154912"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Yuugi Izakaya. Looking forward to catching up! https://maps.google.com/?cid=1437511008178154912"
   },
   {
    "name": "The Katsu and Salmon",
@@ -1063,7 +1063,7 @@
    "lat": 43.654295,
    "lng": -79.390941,
    "found_by": "Japanese restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at The Katsu and Salmon. Come hungry! https://maps.google.com/?cid=15243738321795979337"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at The Katsu and Salmon. Hope to see you there! https://maps.google.com/?cid=15243738321795979337"
   },
   {
    "name": "Tokyo Asakusa Shitamachi Tendon Akimitsu Canada",
@@ -1088,7 +1088,7 @@
    "lat": 43.6573242,
    "lng": -79.3836163,
    "found_by": "Japanese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Tokyo Asakusa Shitamachi Tendon Akimitsu Canada. Looking forward to catching up! https://maps.google.com/?cid=13434885375460277688"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Tokyo Asakusa Shitamachi Tendon Akimitsu Canada. It'll be great to see you all! https://maps.google.com/?cid=13434885375460277688"
   },
   {
    "name": "Gyugyuya (Downtown Toronto)",
@@ -1105,7 +1105,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.3,
-   "reviews": 1380,
+   "reviews": 1379,
    "phone": "(416) 546-5629",
    "website": "http://gyugyuya.com/",
    "maps": "https://maps.google.com/?cid=16167905934640442613&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1113,7 +1113,7 @@
    "lat": 43.6550055,
    "lng": -79.3864423,
    "found_by": "Japanese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Gyugyuya (Downtown Toronto). Looking forward to catching up! https://maps.google.com/?cid=16167905934640442613"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Gyugyuya (Downtown Toronto). It'll be great to see you all! https://maps.google.com/?cid=16167905934640442613"
   },
   {
    "name": "Japango",
@@ -1138,32 +1138,7 @@
    "lat": 43.655066,
    "lng": -79.385297,
    "found_by": "lunch",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Japango. Looking forward to catching up! https://maps.google.com/?cid=12388679467569966656"
-  },
-  {
-   "name": "Hana Don Japanese Cuisine & Bar",
-   "cuisine": "Japanese",
-   "cuisine_full": "Japanese restaurant",
-   "thai": false,
-   "address": "128 Dundas St W, Toronto, ON M5G 1C3",
-   "walk_min": 15,
-   "metres": 906,
-   "hours": "11:30 a.m. to 10 p.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4.4,
-   "reviews": 866,
-   "phone": "(416) 348-8688",
-   "website": "https://hanadon.ca/",
-   "maps": "https://maps.google.com/?cid=11506001389707277967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.655732,
-   "lng": -79.38457629999999,
-   "found_by": "Japanese restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Hana Don Japanese Cuisine & Bar. Hope to see you there! https://maps.google.com/?cid=11506001389707277967"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Japango. It'll be great to see you all! https://maps.google.com/?cid=12388679467569966656"
   },
   {
    "name": "YOU DON YA",
@@ -1180,7 +1155,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.4,
-   "reviews": 1052,
+   "reviews": 1053,
    "phone": "(647) 748-9399",
    "website": "https://youdonya.com/",
    "maps": "https://maps.google.com/?cid=12272691122383102150&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1188,7 +1163,7 @@
    "lat": 43.6557884,
    "lng": -79.38419379999999,
    "found_by": "Japanese restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at YOU DON YA. It'll be great to see you all! https://maps.google.com/?cid=12272691122383102150"
+   "msg": "Hi all, lab lunch today is at 11:30 at YOU DON YA, about a 15-minute walk. See you there! https://maps.google.com/?cid=12272691122383102150"
   },
   {
    "name": "Monkey Sushi Downtown (Edward)",
@@ -1213,7 +1188,32 @@
    "lat": 43.6566262,
    "lng": -79.3836149,
    "found_by": "Japanese restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Monkey Sushi Downtown (Edward). It'll be great to see you all! https://maps.google.com/?cid=11095128211199467386"
+   "msg": "Hi all, lab lunch today is at 11:30 at Monkey Sushi Downtown (Edward), about a 15-minute walk. See you there! https://maps.google.com/?cid=11095128211199467386"
+  },
+  {
+   "name": "Hana Don Japanese Cuisine & Bar",
+   "cuisine": "Japanese",
+   "cuisine_full": "Japanese restaurant",
+   "thai": false,
+   "address": "128 Dundas St W, Toronto, ON M5G 1C3",
+   "walk_min": 15,
+   "metres": 906,
+   "hours": "11:30 a.m. to 10 p.m.",
+   "price": "$20–30",
+   "price_lo": 20.0,
+   "price_hi": 30.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.4,
+   "reviews": 866,
+   "phone": "(416) 348-8688",
+   "website": "https://hanadon.ca/",
+   "maps": "https://maps.google.com/?cid=11506001389707277967&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.655732,
+   "lng": -79.38457629999999,
+   "found_by": "Japanese restaurant",
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Hana Don Japanese Cuisine & Bar. Looking forward to catching up! https://maps.google.com/?cid=11506001389707277967"
   },
   {
    "name": "Seoul Gamjatang",
@@ -1230,7 +1230,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.6,
-   "reviews": 179,
+   "reviews": 178,
    "phone": "(647) 523-6178",
    "website": "",
    "maps": "https://maps.google.com/?cid=7464068041830125402&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1238,7 +1238,32 @@
    "lat": 43.6561197,
    "lng": -79.39239669999999,
    "found_by": "Korean restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Seoul Gamjatang, about a 8-minute walk. See you there! https://maps.google.com/?cid=7464068041830125402"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Seoul Gamjatang. Come hungry! https://maps.google.com/?cid=7464068041830125402"
+  },
+  {
+   "name": "BOM Bibimbap",
+   "cuisine": "Korean",
+   "cuisine_full": "Korean restaurant",
+   "thai": false,
+   "address": "72 Gerrard St W, Toronto, ON M5G 1J5",
+   "walk_min": 12,
+   "metres": 714,
+   "hours": "11 a.m. to 4 p.m.",
+   "price": "$20–30",
+   "price_lo": 20.0,
+   "price_hi": 30.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.7,
+   "reviews": 701,
+   "phone": "(416) 971-5882",
+   "website": "http://bombibimbapca.com/",
+   "maps": "https://maps.google.com/?cid=7564604157419671473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.658502999999996,
+   "lng": -79.38521,
+   "found_by": "Korean restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at BOM Bibimbap. It'll be great to see you all! https://maps.google.com/?cid=7564604157419671473"
   },
   {
    "name": "Seoul Gamjatang",
@@ -1255,7 +1280,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.5,
-   "reviews": 1198,
+   "reviews": 1199,
    "phone": "(647) 325-0476",
    "website": "http://seoulgamjatang.com/?utm_source=Google&utm_medium=organic&utm_campaign=GBP",
    "maps": "https://maps.google.com/?cid=17828977353159405783&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1263,57 +1288,7 @@
    "lat": 43.662851599999996,
    "lng": -79.38344599999999,
    "found_by": "restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Seoul Gamjatang, about a 14-minute walk. See you there! https://maps.google.com/?cid=17828977353159405783"
-  },
-  {
-   "name": "Bapbo Korean Restaurant",
-   "cuisine": "Korean",
-   "cuisine_full": "Korean restaurant",
-   "thai": false,
-   "address": "142 Dundas St W, Toronto, ON M5G 1C3",
-   "walk_min": 14,
-   "metres": 892,
-   "hours": "11:30 a.m. to 10 p.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4.4,
-   "reviews": 2467,
-   "phone": "(647) 352-3312",
-   "website": "",
-   "maps": "https://maps.google.com/?cid=6715460442561543427&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.6555944,
-   "lng": -79.3849417,
-   "found_by": "restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Bapbo Korean Restaurant. It'll be great to see you all! https://maps.google.com/?cid=6715460442561543427"
-  },
-  {
-   "name": "BIWON Korean Restaurant",
-   "cuisine": "Korean barbecue",
-   "cuisine_full": "Korean barbecue restaurant",
-   "thai": false,
-   "address": "473 Dundas St W, Toronto, ON M5T 1G8",
-   "walk_min": 14,
-   "metres": 879,
-   "hours": "11 a.m. to 3:30 a.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4.6,
-   "reviews": 3556,
-   "phone": "(647) 351-3366",
-   "website": "http://www.biwon.ca/",
-   "maps": "https://maps.google.com/?cid=17263470776398197726&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.6530506,
-   "lng": -79.39684559999999,
-   "found_by": "Korean restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at BIWON Korean Restaurant. Come hungry! https://maps.google.com/?cid=17263470776398197726"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Seoul Gamjatang. Come hungry! https://maps.google.com/?cid=17828977353159405783"
   },
   {
    "name": "Chef Reza Downtown",
@@ -1338,7 +1313,7 @@
    "lat": 43.6649903,
    "lng": -79.3847898,
    "found_by": "Middle Eastern restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Chef Reza Downtown. Looking forward to catching up! https://maps.google.com/?cid=2855082921458974753"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Chef Reza Downtown. It'll be great to see you all! https://maps.google.com/?cid=2855082921458974753"
   },
   {
    "name": "Shamshiri Restaurant",
@@ -1355,7 +1330,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.7,
-   "reviews": 844,
+   "reviews": 845,
    "phone": "(416) 578-4000",
    "website": "https://shamshiri.ca/",
    "maps": "https://maps.google.com/?cid=12439555611616767308&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1363,7 +1338,7 @@
    "lat": 43.666762999999996,
    "lng": -79.3854952,
    "found_by": "restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Shamshiri Restaurant, about a 15-minute walk. See you there! https://maps.google.com/?cid=12439555611616767308"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Shamshiri Restaurant. Come hungry! https://maps.google.com/?cid=12439555611616767308"
   },
   {
    "name": "Adega Restaurante",
@@ -1388,7 +1363,7 @@
    "lat": 43.6574337,
    "lng": -79.3832666,
    "found_by": "restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Adega Restaurante. Looking forward to catching up! https://maps.google.com/?cid=10909748281956575952"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Adega Restaurante. It'll be great to see you all! https://maps.google.com/?cid=10909748281956575952"
   },
   {
    "name": "Machida Shoten (College St)",
@@ -1413,7 +1388,7 @@
    "lat": 43.6576902,
    "lng": -79.4027093,
    "found_by": "Japanese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Machida Shoten (College St). Looking forward to catching up! https://maps.google.com/?cid=17859833149309091428"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Machida Shoten (College St). It'll be great to see you all! https://maps.google.com/?cid=17859833149309091428"
   },
   {
    "name": "Konjiki Ramen (Downtown)",
@@ -1430,7 +1405,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.5,
-   "reviews": 1614,
+   "reviews": 1615,
    "phone": "(416) 519-6794",
    "website": "https://konjikiramen.com/",
    "maps": "https://maps.google.com/?cid=6283243300537331935&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1438,7 +1413,7 @@
    "lat": 43.6573168,
    "lng": -79.3836382,
    "found_by": "Japanese restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Konjiki Ramen (Downtown). Hope to see you there! https://maps.google.com/?cid=6283243300537331935"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Konjiki Ramen (Downtown). Looking forward to catching up! https://maps.google.com/?cid=6283243300537331935"
   },
   {
    "name": "Tosto",
@@ -1463,7 +1438,7 @@
    "lat": 43.661198,
    "lng": -79.386414,
    "found_by": "Italian restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Tosto. Hope to see you there! https://maps.google.com/?cid=2316692883821286731"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Tosto. Looking forward to catching up! https://maps.google.com/?cid=2316692883821286731"
   },
   {
    "name": "Korean Grill House Spadina",
@@ -1480,7 +1455,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.8,
-   "reviews": 2436,
+   "reviews": 2454,
    "phone": "(647) 368-8380",
    "website": "",
    "maps": "https://maps.google.com/?cid=12245415044735433985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1488,7 +1463,7 @@
    "lat": 43.6573534,
    "lng": -79.399445,
    "found_by": "lunch",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Korean Grill House Spadina. Come hungry! https://maps.google.com/?cid=12245415044735433985"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Korean Grill House Spadina. Hope to see you there! https://maps.google.com/?cid=12245415044735433985"
   },
   {
    "name": "MIA Brunch Bar Downtown",
@@ -1505,7 +1480,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 4.5,
-   "reviews": 263,
+   "reviews": 264,
    "phone": "(416) 792-4000",
    "website": "https://www.miabrunchbar.com/",
    "maps": "https://maps.google.com/?cid=16971228898851497582&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1513,7 +1488,32 @@
    "lat": 43.6617719,
    "lng": -79.3843073,
    "found_by": "lunch",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at MIA Brunch Bar Downtown. Hope to see you there! https://maps.google.com/?cid=16971228898851497582"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at MIA Brunch Bar Downtown. Looking forward to catching up! https://maps.google.com/?cid=16971228898851497582"
+  },
+  {
+   "name": "烹小鲜 Hao’s Bistro",
+   "cuisine": "Restaurant",
+   "cuisine_full": "Restaurant",
+   "thai": false,
+   "address": "339 Spadina Ave., Toronto, ON M5T 2G3",
+   "walk_min": 12,
+   "metres": 728,
+   "hours": "11 a.m. to 11 p.m.",
+   "price": "$20–30",
+   "price_lo": 20.0,
+   "price_hi": 30.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.9,
+   "reviews": 705,
+   "phone": "(647) 616-3935",
+   "website": "http://www.haosbistro.com/",
+   "maps": "https://maps.google.com/?cid=3254852237263047515&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": null,
+   "lat": 43.6550885,
+   "lng": -79.3984771,
+   "found_by": "Chinese restaurant",
+   "msg": "Hi team, our lab lunch is at 11:30 today at 烹小鲜 Hao’s Bistro. Come hungry! https://maps.google.com/?cid=3254852237263047515"
   },
   {
    "name": "The Elm Tavern",
@@ -1538,7 +1538,32 @@
    "lat": 43.6580722,
    "lng": -79.3829332,
    "found_by": "restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at The Elm Tavern, about a 15-minute walk. See you there! https://maps.google.com/?cid=10857227266667812826"
+   "msg": "Hi team, our lab lunch is at 11:30 today at The Elm Tavern. Come hungry! https://maps.google.com/?cid=10857227266667812826"
+  },
+  {
+   "name": "Wah Too Seafood Restaurant",
+   "cuisine": "Seafood",
+   "cuisine_full": "Seafood restaurant",
+   "thai": false,
+   "address": "58 Centre Ave, Toronto, ON M5G 1C7",
+   "walk_min": 13,
+   "metres": 830,
+   "hours": "11 a.m. to 11 p.m.",
+   "price": "$10–70",
+   "price_lo": 10.0,
+   "price_hi": 70.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.3,
+   "reviews": 1108,
+   "phone": "(416) 971-6567",
+   "website": "https://wahtooseafood.gbiz.shop/",
+   "maps": "https://maps.google.com/?cid=2115054025771256314&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.6547309,
+   "lng": -79.3872203,
+   "found_by": "restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Wah Too Seafood Restaurant. Hope to see you there! https://maps.google.com/?cid=2115054025771256314"
   },
   {
    "name": "Red Lobster",
@@ -1563,7 +1588,32 @@
    "lat": 43.6561537,
    "lng": -79.3836239,
    "found_by": "lunch",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Red Lobster. It'll be great to see you all! https://maps.google.com/?cid=2954330867579605978"
+   "msg": "Hi all, lab lunch today is at 11:30 at Red Lobster, about a 15-minute walk. See you there! https://maps.google.com/?cid=2954330867579605978"
+  },
+  {
+   "name": "Tokyo Sushi",
+   "cuisine": "Sushi",
+   "cuisine_full": "Sushi restaurant",
+   "thai": false,
+   "address": "33 St Joseph St, Toronto, ON M4Y 1J8",
+   "walk_min": 13,
+   "metres": 782,
+   "hours": "11:30 a.m. to 9:30 p.m.",
+   "price": "$20–30",
+   "price_lo": 20.0,
+   "price_hi": 30.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.5,
+   "reviews": 1547,
+   "phone": "(416) 513-0002",
+   "website": "https://tokyosushitoronto.com/",
+   "maps": "https://maps.google.com/?cid=6470061256251058516&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.665709799999995,
+   "lng": -79.3869223,
+   "found_by": "Japanese restaurant",
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Tokyo Sushi. Hope to see you there! https://maps.google.com/?cid=6470061256251058516"
   },
   {
    "name": "Kyoto House",
@@ -1580,7 +1630,7 @@
    "price_level": "$$",
    "no_price": false,
    "rating": 3.9,
-   "reviews": 2957,
+   "reviews": 2958,
    "phone": "(416) 585-2223",
    "website": "https://order.mrsdigi.com/dowo.php/010913191601061/491a9aef-a6cf-5859-b2ab-8ccaacd74a0f",
    "maps": "https://maps.google.com/?cid=220087541071364339&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1588,7 +1638,7 @@
    "lat": 43.65525350000001,
    "lng": -79.38532430000001,
    "found_by": "Japanese restaurant",
-   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Kyoto House. Hope to see you there! https://maps.google.com/?cid=220087541071364339"
+   "msg": "Hello lab! Let's meet for lunch at 11:30 at Kyoto House. Looking forward to catching up! https://maps.google.com/?cid=220087541071364339"
   },
   {
    "name": "VegeDelight Vegetarian Restaurant Toronto 波羅蜜養生素食餐厅",
@@ -1613,32 +1663,7 @@
    "lat": 43.655084599999995,
    "lng": -79.38631930000001,
    "found_by": "restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at VegeDelight Vegetarian Restaurant Toronto 波羅蜜養生素食餐厅. It'll be great to see you all! https://maps.google.com/?cid=17667013191602147748"
-  },
-  {
-   "name": "Dear Saigon",
-   "cuisine": "Vietnamese",
-   "cuisine_full": "Vietnamese restaurant",
-   "thai": false,
-   "address": "185 College St, Toronto, ON M5T 1P7",
-   "walk_min": 3,
-   "metres": 202,
-   "hours": "10 a.m. to 9 p.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$",
-   "no_price": false,
-   "rating": 4.1,
-   "reviews": 824,
-   "phone": "(437) 914-9132",
-   "website": "http://dearsaigon.com/",
-   "maps": "https://maps.google.com/?cid=11160679655786330329&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.6588774,
-   "lng": -79.3944145,
-   "found_by": "Vietnamese restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Dear Saigon. It'll be great to see you all! https://maps.google.com/?cid=11160679655786330329"
+   "msg": "Hi all, lab lunch today is at 11:30 at VegeDelight Vegetarian Restaurant Toronto 波羅蜜養生素食餐厅, about a 14-minute walk. See you there! https://maps.google.com/?cid=17667013191602147748"
   },
   {
    "name": "Ba Ngoai Vietnamese Home Kitchen",
@@ -1663,7 +1688,7 @@
    "lat": 43.655830099999996,
    "lng": -79.3938338,
    "found_by": "Vietnamese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Ba Ngoai Vietnamese Home Kitchen. Looking forward to catching up! https://maps.google.com/?cid=12377621493670022554"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at Ba Ngoai Vietnamese Home Kitchen. It'll be great to see you all! https://maps.google.com/?cid=12377621493670022554"
   },
   {
    "name": "Pho Le 錦麗 (Baldwin)",
@@ -1688,32 +1713,7 @@
    "lat": 43.6557495,
    "lng": -79.3939252,
    "found_by": "Vietnamese restaurant",
-   "msg": "Hi all, lab lunch today is at 11:30 at Pho Le 錦麗 (Baldwin), about a 9-minute walk. See you there! https://maps.google.com/?cid=14374314202192047650"
-  },
-  {
-   "name": "Anh Dao Restaurant",
-   "cuisine": "Vietnamese",
-   "cuisine_full": "Vietnamese restaurant",
-   "thai": false,
-   "address": "383 Spadina Ave., Toronto, ON M5T 2G6",
-   "walk_min": 11,
-   "metres": 651,
-   "hours": "11 a.m. to 10 p.m.",
-   "price": "$20–30",
-   "price_lo": 20.0,
-   "price_hi": 30.0,
-   "price_level": "$",
-   "no_price": false,
-   "rating": 4.4,
-   "reviews": 1308,
-   "phone": "(416) 598-4514",
-   "website": "",
-   "maps": "https://maps.google.com/?cid=960900477637017050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.6563042,
-   "lng": -79.3991053,
-   "found_by": "restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at Anh Dao Restaurant. Looking forward to catching up! https://maps.google.com/?cid=960900477637017050"
+   "msg": "Hi team, our lab lunch is at 11:30 today at Pho Le 錦麗 (Baldwin). Come hungry! https://maps.google.com/?cid=14374314202192047650"
   },
   {
    "name": "Saigon Lotus",
@@ -1738,7 +1738,32 @@
    "lat": 43.65441020000001,
    "lng": -79.3992766,
    "found_by": "Thai restaurant",
-   "msg": "Hi everyone, join us for lab lunch at 11:30 at Saigon Lotus. It'll be great to see you all! https://maps.google.com/?cid=17485669407857843754"
+   "msg": "Hi all, lab lunch today is at 11:30 at Saigon Lotus, about a 13-minute walk. See you there! https://maps.google.com/?cid=17485669407857843754"
+  },
+  {
+   "name": "TRE - Viet Heritage Kitchen & Bar",
+   "cuisine": "Vietnamese",
+   "cuisine_full": "Vietnamese restaurant",
+   "thai": false,
+   "address": "31 Elm St 2nd floor, Toronto, ON M5G 1H1",
+   "walk_min": 15,
+   "metres": 916,
+   "hours": "11:30 a.m. to midnight",
+   "price": "$20–40",
+   "price_lo": 20.0,
+   "price_hi": 40.0,
+   "price_level": "$$",
+   "no_price": false,
+   "rating": 4.8,
+   "reviews": 1432,
+   "phone": "(437) 880-9462",
+   "website": "https://www.trerestaurant.ca/",
+   "maps": "https://maps.google.com/?cid=14445451035308955991&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "reservable": true,
+   "lat": 43.6574192,
+   "lng": -79.3830942,
+   "found_by": "Vietnamese restaurant",
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at TRE - Viet Heritage Kitchen & Bar. It'll be great to see you all! https://maps.google.com/?cid=14445451035308955991"
   },
   {
    "name": "Pho Anh Vu Toronto",
@@ -1763,32 +1788,7 @@
    "lat": 43.665563999999996,
    "lng": -79.3847002,
    "found_by": "Vietnamese restaurant",
-   "msg": "Hi team, our lab lunch is at 11:30 today at Pho Anh Vu Toronto. Come hungry! https://maps.google.com/?cid=16066145852586441317"
-  },
-  {
-   "name": "TRE - Viet Heritage Kitchen & Bar",
-   "cuisine": "Vietnamese",
-   "cuisine_full": "Vietnamese restaurant",
-   "thai": false,
-   "address": "31 Elm St 2nd floor, Toronto, ON M5G 1H1",
-   "walk_min": 15,
-   "metres": 916,
-   "hours": "11:30 a.m. to midnight",
-   "price": "$20–40",
-   "price_lo": 20.0,
-   "price_hi": 40.0,
-   "price_level": "$$",
-   "no_price": false,
-   "rating": 4.8,
-   "reviews": 1424,
-   "phone": "(437) 880-9462",
-   "website": "https://www.trerestaurant.ca/",
-   "maps": "https://maps.google.com/?cid=14445451035308955991&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-   "reservable": true,
-   "lat": 43.6574192,
-   "lng": -79.3830942,
-   "found_by": "Vietnamese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at TRE - Viet Heritage Kitchen & Bar. Looking forward to catching up! https://maps.google.com/?cid=14445451035308955991"
+   "msg": "Hi everyone! We will be having our lab lunch at 11:30 at Pho Anh Vu Toronto. Hope to see you there! https://maps.google.com/?cid=16066145852586441317"
   },
   {
    "name": "PHO CO",
@@ -1805,7 +1805,7 @@
    "price_level": "$",
    "no_price": false,
    "rating": 4.9,
-   "reviews": 63,
+   "reviews": 64,
    "phone": "(416) 925-3888",
    "website": "http://phoco.ca/",
    "maps": "https://maps.google.com/?cid=10689346002993593177&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
@@ -1813,7 +1813,7 @@
    "lat": 43.6668375,
    "lng": -79.38551249999999,
    "found_by": "Vietnamese restaurant",
-   "msg": "Hello lab! Let's meet for lunch at 11:30 at PHO CO. Looking forward to catching up! https://maps.google.com/?cid=10689346002993593177"
+   "msg": "Hi everyone, join us for lab lunch at 11:30 at PHO CO. It'll be great to see you all! https://maps.google.com/?cid=10689346002993593177"
   }
  ],
  "errors": []
