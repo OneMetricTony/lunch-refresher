@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-29T07:10:19-05:00",
- "date": "2026-12-29",
+ "fetched_at": "2026-12-30T07:08:52-05:00",
+ "date": "2026-12-30",
  "party": 8,
  "time": "11:30",
  "by_name": {
@@ -166,7 +166,7 @@
      "isAvailable": true
     },
     {
-     "time": "12:15",
+     "time": "12:00",
      "isAvailable": true
     }
    ],
@@ -190,11 +190,11 @@
      "isAvailable": true
     },
     {
-     "time": "11:45",
+     "time": "12:00",
      "isAvailable": true
     },
     {
-     "time": "12:00",
+     "time": "12:15",
      "isAvailable": true
     }
    ],
