@@ -1,12 +1,12 @@
 {
- "fetched_at": "2026-12-30T07:08:52-05:00",
- "date": "2026-12-30",
+ "fetched_at": "2026-12-31T07:09:28-05:00",
+ "date": "2026-12-31",
  "party": 8,
  "time": "11:30",
  "by_name": {
-  "LHAO Thai Chinese by Koh Lipe": {
-   "slug": "lhao-toronto",
-   "opentable_url": "https://www.opentable.ca/r/lhao-toronto",
+  "Koh Lipe Thai Kitchen": {
+   "slug": "koh-lipe-thai-downtown-toronto",
+   "opentable_url": "https://www.opentable.ca/r/koh-lipe-thai-downtown-toronto",
    "status": "ok",
    "slots": [
     {
@@ -22,19 +22,19 @@
      "isAvailable": true
     },
     {
-     "time": "11:45",
+     "time": "14:00",
      "isAvailable": true
     },
     {
-     "time": "12:00",
+     "time": "14:15",
      "isAvailable": true
     }
    ],
    "slots_available": 3
   },
-  "Koh Lipe Thai Kitchen": {
-   "slug": "koh-lipe-thai-downtown-toronto",
-   "opentable_url": "https://www.opentable.ca/r/koh-lipe-thai-downtown-toronto",
+  "LHAO Thai Chinese by Koh Lipe": {
+   "slug": "lhao-toronto",
+   "opentable_url": "https://www.opentable.ca/r/lhao-toronto",
    "status": "ok",
    "slots": [
     {
@@ -102,8 +102,8 @@
      "isAvailable": true
     },
     {
-     "time": "11:30",
-     "isAvailable": true
+     "time": null,
+     "isAvailable": false
     },
     {
      "time": "11:45",
@@ -114,35 +114,7 @@
      "isAvailable": true
     }
    ],
-   "slots_available": 5
-  },
-  "Som Tum Jinda Kensington": {
-   "slug": "som-tum-jinda-kensington-toronto",
-   "opentable_url": "https://www.opentable.ca/r/som-tum-jinda-kensington-toronto",
-   "status": "ok",
-   "slots": [
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:45",
-     "isAvailable": true
-    },
-    {
-     "time": "12:00",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 3
+   "slots_available": 4
   },
   "Gallery Grill": {
    "slug": "gallery-grill-toronto",
@@ -190,11 +162,11 @@
      "isAvailable": true
     },
     {
-     "time": "12:00",
+     "time": "11:45",
      "isAvailable": true
     },
     {
-     "time": "12:15",
+     "time": "12:00",
      "isAvailable": true
     }
    ],
@@ -256,6 +228,13 @@
    ],
    "slots_available": 3
   },
+  "Original Ka Chi": {
+   "slug": "original-ka-chi-kenshington-market-toronto",
+   "opentable_url": "https://www.opentable.ca/r/original-ka-chi-kenshington-market-toronto",
+   "status": "no_data",
+   "slots": [],
+   "slots_available": 0
+  },
   "Adega Restaurante": {
    "slug": "adega-restaurante",
    "opentable_url": "https://www.opentable.ca/adega-restaurante",
@@ -270,8 +249,8 @@
      "isAvailable": true
     },
     {
-     "time": "11:30",
-     "isAvailable": true
+     "time": null,
+     "isAvailable": false
     },
     {
      "time": "11:45",
@@ -282,7 +261,7 @@
      "isAvailable": true
     }
    ],
-   "slots_available": 5
+   "slots_available": 4
   },
   "Fran's Restaurant": {
    "slug": "frans-restaurant-toronto",
