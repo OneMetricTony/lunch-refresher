@@ -1,122 +1,16 @@
 {
- "month": "2026-12",
+ "month": "2027-01",
  "limit": 950,
  "used": {
-  "lunch": 312,
-  "place_finder": 180,
-  "union_dinner": 62
+  "lunch": 17,
+  "place_finder": 0,
+  "union_dinner": 0
  },
  "log": [
   {
-   "t": "2026-12-15T00:30:00-05:00",
-   "who": "lunch",
-   "calls": 19,
-   "note": "estimate: data.json in the first commit (possible local run), 19 = max per run"
-  },
-  {
-   "t": "2026-12-15T00:30:44-05:00",
-   "who": "lunch",
-   "calls": 19,
-   "note": "estimate: workflow_dispatch run, 19 = max per run"
-  },
-  {
-   "t": "2026-12-16T00:07:51-05:00",
-   "who": "lunch",
-   "calls": 19,
-   "note": "estimate: scheduled run, 19 = max per run"
-  },
-  {
-   "t": "2026-12-16T15:23:22-05:00",
-   "who": "lunch",
-   "calls": 19,
-   "note": "estimate: duplicate scheduled run (GitHub cron drift), 19 = max per run"
-  },
-  {
-   "t": "2026-12-16T22:05:00-05:00",
-   "who": "place_finder",
-   "calls": 168,
-   "note": "estimate: 14 run folders in place_finder/ from Dec 14-16 x 12 calls"
-  },
-  {
-   "t": "2026-12-16T22:09:00-05:00",
-   "who": "union_dinner",
-   "calls": 62,
-   "note": "estimate: up to 2 fetch.py runs x 31 calls"
-  },
-  {
-   "t": "2026-12-17T12:16:48-05:00",
+   "t": "2027-01-01T07:00:32-05:00",
    "who": "lunch",
    "calls": 17
-  },
-  {
-   "t": "2026-12-18T11:52:08-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-19T10:59:08-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-20T11:16:12-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-22T13:06:01-05:00",
-   "who": "lunch",
-   "calls": 15
-  },
-  {
-   "t": "2026-12-23T13:02:05-05:00",
-   "who": "lunch",
-   "calls": 15
-  },
-  {
-   "t": "2026-12-24T07:00:18-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-25T07:00:19-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-26T07:00:17-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-26T10:48:46-05:00",
-   "who": "place_finder",
-   "calls": 6
-  },
-  {
-   "t": "2026-12-26T11:00:18-05:00",
-   "who": "place_finder",
-   "calls": 6
-  },
-  {
-   "t": "2026-12-27T07:00:20-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-29T07:00:21-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-30T07:00:18-05:00",
-   "who": "lunch",
-   "calls": 19
-  },
-  {
-   "t": "2026-12-31T07:00:32-05:00",
-   "who": "lunch",
-   "calls": 18
   }
  ]
 }
