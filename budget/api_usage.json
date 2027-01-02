@@ -2,7 +2,7 @@
  "month": "2027-01",
  "limit": 950,
  "used": {
-  "lunch": 17,
+  "lunch": 36,
   "place_finder": 0,
   "union_dinner": 0
  },
@@ -11,6 +11,11 @@
    "t": "2027-01-01T07:00:32-05:00",
    "who": "lunch",
    "calls": 17
+  },
+  {
+   "t": "2027-01-02T07:00:14-05:00",
+   "who": "lunch",
+   "calls": 19
   }
  ]
 }
