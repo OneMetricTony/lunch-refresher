@@ -1,40 +1,12 @@
 {
- "fetched_at": "2027-01-01T07:06:39-05:00",
- "date": "2027-01-01",
+ "fetched_at": "2027-01-02T07:04:48-05:00",
+ "date": "2027-01-02",
  "party": 8,
  "time": "11:30",
  "by_name": {
-  "LHAO Thai Chinese by Koh Lipe": {
-   "slug": "lhao-toronto",
-   "opentable_url": "https://www.opentable.ca/r/lhao-toronto",
-   "status": "ok",
-   "slots": [
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": null,
-     "isAvailable": false
-    },
-    {
-     "time": "12:00",
-     "isAvailable": true
-    },
-    {
-     "time": "12:15",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 2
-  },
-  "Gallery Grill": {
-   "slug": "gallery-grill-toronto",
-   "opentable_url": "https://www.opentable.ca/r/gallery-grill-toronto",
+  "Bangkok Garden": {
+   "slug": "bangkok-garden",
+   "opentable_url": "https://www.opentable.ca/r/bangkok-garden",
    "status": "ok",
    "slots": [
     {
@@ -59,6 +31,34 @@
     }
    ],
    "slots_available": 5
+  },
+  "Piano Piano Restaurant": {
+   "slug": "piano-piano-toronto",
+   "opentable_url": "https://www.opentable.ca/r/piano-piano-toronto",
+   "status": "ok",
+   "slots": [
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": null,
+     "isAvailable": false
+    },
+    {
+     "time": "11:30",
+     "isAvailable": true
+    },
+    {
+     "time": "12:00",
+     "isAvailable": true
+    },
+    {
+     "time": "12:30",
+     "isAvailable": true
+    }
+   ],
+   "slots_available": 3
   },
   "Yuugi Izakaya": {
    "slug": "yuugi-izakaya-toronto",
@@ -87,62 +87,6 @@
     }
    ],
    "slots_available": 3
-  },
-  "Original Ka Chi": {
-   "slug": "original-ka-chi-kenshington-market-toronto",
-   "opentable_url": "https://www.opentable.ca/r/original-ka-chi-kenshington-market-toronto",
-   "status": "ok",
-   "slots": [
-    {
-     "time": "08:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:15",
-     "isAvailable": true
-    },
-    {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:45",
-     "isAvailable": true
-    },
-    {
-     "time": "12:30",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 5
-  },
-  "Adega Restaurante": {
-   "slug": "adega-restaurante",
-   "opentable_url": "https://www.opentable.ca/adega-restaurante",
-   "status": "ok",
-   "slots": [
-    {
-     "time": "11:00",
-     "isAvailable": true
-    },
-    {
-     "time": "11:15",
-     "isAvailable": true
-    },
-    {
-     "time": "11:30",
-     "isAvailable": true
-    },
-    {
-     "time": "11:45",
-     "isAvailable": true
-    },
-    {
-     "time": "12:00",
-     "isAvailable": true
-    }
-   ],
-   "slots_available": 5
   },
   "Fran's Restaurant": {
    "slug": "frans-restaurant-toronto",
